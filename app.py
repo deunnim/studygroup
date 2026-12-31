@@ -1,59 +1,104 @@
 from pathlib import Path
-import json, html, re, hashlib
+import json, html, re, hashlib, os, calendar, hmac
 from datetime import date, timedelta
 from urllib.parse import quote_plus
 import fitz
 import streamlit as st
+from storage import Store, MEMBERS, now_seoul, stamp, submission_state, MAX_BYTES
+from weekly_sets import WEEKLY, question_ids, build_pdf
 
 ROOT=Path(__file__).resolve().parent
-st.set_page_config(page_title="임용 기출 연결 스터디",page_icon="📚",layout="wide",initial_sidebar_state="collapsed")
+st.set_page_config(page_title="세 사람의 임용 스터디",page_icon="🌷",layout="wide",initial_sidebar_state="collapsed")
 DATA=json.loads((ROOT/"data/questions.json").read_text(encoding="utf-8"))
 PLAN=json.loads((ROOT/"data/plan.json").read_text(encoding="utf-8"))
 CH=PLAN["chapters"]; SCHEDULE=PLAN["schedule"]; MEET=PLAN["meetings"]
 BY_ID={q["id"]:q for q in DATA}
 BOOKS={"PLLT":("영교론","Principles of Language Learning and Teaching · 6th","📘"),"TBP":("교방론","Teaching by Principles · 4th","📗"),"ACP":("음성학","A Course in Phonetics · 7th","📙"),"CLA":("영어학","Contemporary Linguistic Analysis · 9th","📕")}
-for k,v in {"view":"계획표","month":"01","chapter":None,"day":None,"meeting":None,"question":None,"answers":set(),"status":{},"draft":{},"uploads":{}}.items():
+for k,v in {"view":"계획표","month":"01","chapter":None,"day":None,"meeting":None,"question":None,"answers":set(),"status":{},"draft":{},"uploads":{},"member":None,"selected_pdf":None}.items():
     if k not in st.session_state:st.session_state[k]=v
 SS=st.session_state
+def config(key,default=None):
+ try:return st.secrets.get(key,os.getenv(key,default))
+ except Exception:return os.getenv(key,default)
+DB_URL=config("DATABASE_URL")
+PIN_MAP=config("MEMBER_PINS",{})
+if isinstance(PIN_MAP,str):
+ try:PIN_MAP=json.loads(PIN_MAP)
+ except Exception:PIN_MAP={}
+PIN_ENABLED=bool(PIN_MAP)
+PIN_VALID=all(str(PIN_MAP.get(n,"")).strip() for n in MEMBERS) if PIN_ENABLED else not DB_URL
+@st.cache_resource
+def get_store(path,url):return Store(path,url)
+try:
+ STORE=get_store(str(config("SUBMISSIONS_DB_PATH",ROOT/"data/local_submissions.sqlite3")),DB_URL)
+except Exception:
+ STORE=None
+STUDY_BY_DATE={x["date"]:x for x in SCHEDULE}
+MEET_BY_DATE={x["date"]:x for x in MEET}
+AVATARS={"민채":"🐰","주원":"🐻","든님":"🐱"}
+
 def esc(x):return html.escape(str(x))
 def box(body,cls="panel"):st.markdown(f'<div class="{cls}">{body}</div>',unsafe_allow_html=True)
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
 :root{color-scheme:light}
-.stApp{background:#f4f6fa;color:#17233c;font-family:'Noto Sans KR',sans-serif}
-[data-testid="stHeader"]{background:rgba(244,246,250,.95)}
-.block-container{max-width:1120px;padding:2rem 1.5rem 4rem}
-h1,h2,h3,p,label,div[data-testid="stMarkdownContainer"]{color:#17233c}
-.hero{padding:28px 30px;border-radius:24px;background:linear-gradient(115deg,#182e52,#365e94);color:white;box-shadow:0 12px 32px #203f6622;margin-bottom:12px}
-.hero h1{color:white;font-size:clamp(24px,4vw,37px);margin:0 0 8px;letter-spacing:-1.5px;font-weight:800}
-.hero p{color:#d7e6ff;margin:0;line-height:1.65;font-size:15px}
-.hero .eyebrow{font-size:13px;letter-spacing:1px;color:#a9d9ff;font-weight:700;margin-bottom:9px}
-.panel{background:white;border:1px solid #dfe5ee;border-radius:17px;padding:17px 20px;margin:6px 0 12px;box-shadow:0 3px 10px #122e5010}
-.panel h3{font-size:20px;margin:3px 0 5px;line-height:1.4}
-.panel p{color:#52637d;margin:5px 0;font-size:14px;line-height:1.6}
-.tag{display:inline-block;padding:3px 9px;border-radius:8px;background:#eaf0fa;color:#244b7c;font-weight:700;font-size:12px;margin-right:5px}
-.tag.pllt{background:#e6edf9;color:#2b538a}.tag.tbp{background:#e0f3e9;color:#20614a}.tag.acp{background:#fff1da;color:#805213}.tag.cla{background:#fce6ea;color:#913952}
-.tag.done{background:#dff5e8;color:#206542}.tag.review{background:#fff0d1;color:#845400}
-.stat{background:white;padding:15px 18px;border:1px solid #dfe5ee;border-radius:15px;color:#52637d;font-size:13px}
-.stat b{display:block;font-size:28px;color:#1d355c;line-height:1.5}
-.week{font-weight:800;font-size:18px;color:#293f65;margin:18px 0 4px}
-.note{border-left:4px solid #4779b6;background:#e9effa;border-radius:10px;padding:13px 16px;font-size:14px;color:#233d61;margin:8px 0;line-height:1.65}
-.questionhead{border-left:5px solid #4676b8;background:white;border-radius:13px;padding:14px 18px;margin:10px 0}
+.stApp{background:#fff9f8;color:#3d344c;font-family:"Pretendard","Noto Sans KR",Arial,sans-serif}
+[data-testid="stHeader"]{background:rgba(255,249,248,.96)}
+.block-container{max-width:1050px;padding:1.6rem 1.6rem 4rem}
+h1,h2,h3,p,label,div[data-testid="stMarkdownContainer"]{color:#3d344c}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 22px;border-radius:23px;background:#fff;border:1px solid #efdee7;box-shadow:0 4px 15px #6d4a7610;margin-bottom:10px}
+.hero h1{font-size:clamp(21px,4vw,30px);margin:0;letter-spacing:-1.2px;color:#584471;font-weight:850}
+.hero p{font-size:13px;color:#85758c;margin:5px 0 0}
+.hero .friends{display:flex;gap:5px;align-items:center}
+.hero .face{font-size:27px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#f3e9fc;box-shadow:0 2px 0 #e7d9f2}
+.hero .face:nth-child(2){background:#fff0d8;box-shadow:0 2px 0 #f4dfbe}
+.hero .face:nth-child(3){background:#e3f4e9;box-shadow:0 2px 0 #d1e8d9}
+.panel{background:#fff;border:1px solid #eadfe8;border-radius:18px;padding:17px 20px;margin:5px 0 10px;box-shadow:0 3px 10px #6d4a760b}
+.panel h3{font-size:19px;margin:3px 0 5px;line-height:1.4}
+.panel p{font-size:14px;color:#756783;margin:5px 0;line-height:1.6}
+.tag{display:inline-block;padding:3px 9px;border-radius:10px;background:#f2ebfa;color:#634c83;font-weight:700;font-size:12px;margin-right:5px}
+.tag.pllt,.legend.pllt{background:#f0e5fc;color:#63468b}.tag.tbp,.legend.tbp{background:#dff2e6;color:#386852}.tag.acp,.legend.acp{background:#ffe9d2;color:#855b32}.tag.cla,.legend.cla{background:#fce0ed;color:#913c68}.legend.zoom{background:#dfeaff;color:#4165a0}
+.tag.done{background:#d9f1e2;color:#206542}.tag.review{background:#fff1d2;color:#845400}
+.legendrow{display:flex;flex-wrap:wrap;gap:5px;margin:1px 0 13px}
+.legend{font-size:12px;border-radius:9px;padding:4px 9px;font-weight:700}
+.monthtitle{font-size:26px;font-weight:850;text-align:center;color:#594475;line-height:44px;letter-spacing:-.5px}
+.weekday{text-align:center;font-size:12px;font-weight:800;color:#83728f;padding:2px 0}
+.weekday.sun{color:#cc6b83}.weekday.sat{color:#718abd}
+.dayempty{border:1px solid #f2e7ee;border-radius:12px;background:#fffdfd;min-height:84px;padding:10px;color:#afa0b1;font-size:13px;font-weight:700}
+.dayempty.outside{opacity:.35;background:transparent;border-color:transparent}
+.note{border-left:4px solid #c0a0e6;background:#f5edfc;border-radius:11px;padding:13px 16px;font-size:14px;color:#5c4878;margin:8px 0;line-height:1.65}
+.questionhead{border-left:5px solid #b292d6;background:white;border-radius:13px;padding:14px 18px;margin:10px 0}
 .questionhead h2{margin:4px 0;font-size:22px;line-height:1.4}
-button[kind="secondary"], [data-testid="stButton"] button{border-radius:12px!important;border:1px solid #cbd6e6!important;background:#fff!important;color:#1d355c!important;font-weight:650!important;min-height:44px;white-space:normal;line-height:1.35;box-shadow:0 2px 5px #142c5210}
-[data-testid="stButton"] button:hover{border-color:#658cba!important;background:#e9f1ff!important}
-[data-testid="stButton"] button[kind="primary"]{background:#284d83!important;color:#fff!important;border-color:#284d83!important}
+.membercard{border-radius:17px;background:white;border:1px solid #eadfe8;padding:15px 12px;text-align:center;min-height:132px}
+.membercard .animal{font-size:30px;line-height:1.3}.membercard .name{font-weight:800;font-size:16px;margin:3px}
+.membercard small{font-size:12px;color:#8b7a91;display:block;margin-top:7px}
+.pill{font-weight:750;font-size:12px;display:inline-block;border-radius:12px;padding:4px 10px;background:#f2edf4;color:#85758b}
+.pill.ok{background:#dcf4e5;color:#31704b}.pill.late{background:#ffedd5;color:#9b5a12}.pill.missing{background:#fce0e7;color:#a04463}
+.deadline{background:#fff3d9;border:1px solid #f2e0bc;border-radius:13px;padding:11px 15px;color:#7e5d37;font-size:14px;margin:7px 0 13px}
+[data-testid="stButton"] button,[data-testid="stDownloadButton"] button{border-radius:12px!important;border:1px solid #e4d7e9!important;background:#fff!important;color:#594475!important;font-weight:700!important;min-height:42px;white-space:pre-line;line-height:1.35;box-shadow:0 2px 5px #6d4a760d}
+[data-testid="stButton"] button:hover{border-color:#c09bdd!important;background:#f4eafe!important}
+[data-testid="stButton"] button[kind="primary"],[data-testid="stDownloadButton"] button[kind="primary"]{background:#9474c4!important;color:white!important;border-color:#9474c4!important}
 [data-testid="stButton"] button p{color:inherit!important}
-[data-testid="stImage"] img{background:white;border-radius:8px;border:1px solid #dce3ef}
-[data-testid="stExpander"]{border-radius:13px;background:#fff}
-[data-testid="stTextArea"] textarea,[data-testid="stTextInput"] input{background:#fff;color:#17233c}
+[class*="st-key-cal_pllt_"] button{background:#f0e5fc!important;border-color:#e6d5fa!important;color:#63468b!important}
+[class*="st-key-cal_tbp_"] button{background:#dff2e6!important;border-color:#d1ebdb!important;color:#386852!important}
+[class*="st-key-cal_acp_"] button{background:#ffe9d2!important;border-color:#f6dfc4!important;color:#855b32!important}
+[class*="st-key-cal_cla_"] button{background:#fce0ed!important;border-color:#f6d1e4!important;color:#913c68!important}
+[class*="st-key-cal_zoom_"] button{background:#dfeaff!important;border-color:#d2e1f8!important;color:#4165a0!important}
+[class*="st-key-cal_prep_"] button{background:#f8ebcf!important;border-color:#f0dfb9!important;color:#886637!important}
+.st-key-cal_grid [data-testid="stButton"] button{min-height:84px;font-size:13px;padding:6px 3px;line-height:1.25;white-space:pre-line}
+.st-key-cal_grid [data-testid="stHorizontalBlock"]{gap:6px;flex-wrap:nowrap}
+.st-key-cal_grid [data-testid="stColumn"]{min-width:0!important;flex:1 1 0!important;width:0!important}
+.st-key-cal_grid [data-testid="stVerticalBlock"]{gap:3px}
+.st-key-cal_grid [data-testid="stMarkdownContainer"] p{margin:0}
+[data-testid="stImage"] img{background:white;border-radius:10px;border:1px solid #eadfe8}
+[data-testid="stExpander"]{border-radius:14px;background:#fff}
+[data-testid="stTextArea"] textarea,[data-testid="stTextInput"] input{background:#fff;color:#3d344c}
 footer{visibility:hidden}
-@media(max-width:640px){.block-container{padding:1rem .75rem 3rem}.hero{padding:20px}.panel{padding:13px}.stat{padding:9px 12px}.stat b{font-size:21px} [data-testid="stHorizontalBlock"]{gap:.45rem}}
+@media(max-width:640px){.block-container{padding:1rem .55rem 3rem}.hero{padding:12px}.hero .face{font-size:19px;width:30px;height:30px}.hero p{font-size:11px}.panel{padding:13px}.st-key-cal_grid [data-testid="stHorizontalBlock"]{gap:3px}.st-key-cal_grid [data-testid="stButton"] button{min-height:70px;padding:2px;font-size:10px}.dayempty{min-height:70px;padding:5px;font-size:11px}.monthtitle{font-size:21px}.weekday{font-size:10px}}
 </style>
 """,unsafe_allow_html=True)
 def go(v,chapter=None,day=None,meeting=None):
- SS.view=v;SS.chapter=chapter;SS.day=day;SS.meeting=meeting;SS.question=None;st.rerun()
+ SS.view=v;SS.chapter=chapter;SS.day=day;SS.meeting=meeting;SS.question=None;SS.selected_pdf=None;st.rerun()
 def status_icon(q):return {"done":"✓","review":"↻"}.get(SS.status.get(q),"○")
 def qsource(row):
  path=ROOT/"data/pdfs"/row["file"]
@@ -91,71 +136,123 @@ def material(pdf_bytes,page,bbox,extra_pages,answer=False):
 def booktag(key):
  c=CH[key]; b=c["book"];return f'<span class="tag {b.lower()}">{BOOKS[b][0]} · {b}</span>'
 def show_header():
- box('<div class="eyebrow">2027년 1–2월 · 영어 임용 스터디</div><h1>원서 × 기출문제</h1><p>스터디 날짜 또는 원서 챕터를 골라 관련 기출을 풀어보세요.</p>',"hero")
- cols=st.columns(3)
- for col,num,label in zip(cols,[len(DATA),sum(x=="done" for x in SS.status.values()),sum(x=="review" for x in SS.status.values())],["전체 기출","학습 완료","다시 볼 문제"]):
-  with col:box(f'<b>{num}</b>{label}',"stat")
+ box('<div><h1>🌷 세 사람의 임용 스터디</h1><p>2027 · 1–2월</p></div><div class="friends"><span class="face">🐰</span><span class="face">🐻</span><span class="face">🐱</span></div>',"hero")
+ if not PIN_VALID:
+  st.error("공유 서버는 세 멤버의 MEMBER_PINS 설정이 필요합니다.")
+ elif PIN_ENABLED:
+  if SS.member:
+   c1,c2=st.columns([3,1])
+   with c1:st.caption(f"{AVATARS[SS.member]} {SS.member} 로그인 중")
+   with c2:
+    if st.button("로그아웃",key="logout"):SS.member=None;SS.selected_pdf=None;st.rerun()
+  else:
+   with st.expander("🔐 멤버 로그인",expanded=True):
+    with st.form("login"):
+     member=st.selectbox("이름",MEMBERS)
+     pin=st.text_input("개인 비밀번호",type="password")
+     if st.form_submit_button("로그인",type="primary"):
+      expected=str(PIN_MAP.get(member,""))
+      if expected and hmac.compare_digest(pin.encode("utf-8"),expected.encode("utf-8")):SS.member=member;st.rerun()
+      else:st.error("비밀번호가 올바르지 않습니다.")
+ else:
+  selected=st.radio("멤버 선택",MEMBERS,index=MEMBERS.index(SS.member) if SS.member in MEMBERS else None,format_func=lambda n:f"{AVATARS[n]} {n}",horizontal=True,key="member_radio")
+  if selected!=SS.member:SS.member=selected;SS.selected_pdf=None
  nav=st.columns(4)
- for c,v in zip(nav,["계획표","원서 챕터","전체 기출","복습함"]):
+ for c,v,label in zip(nav,["계획표","원서 챕터","전체 기출","복습함"],["📅 달력","📚 원서","📝 기출","♡ 복습"]):
   with c:
-   if st.button(v,key="nav"+v,type="primary" if SS.view==v else "secondary",use_container_width=True):go(v)
-def meeting_questions(m):
-    end=date.fromisoformat(m["date"])
-    is_zoom=m["label"].startswith("Zoom")
-    if not is_zoom:
-        return ([q for k in m["chapters"] for q in CH[k]["direct"]],
-                [q for k in m["chapters"] for q in CH[k]["related"]], [])
-    start=end-timedelta(days=end.weekday())
-    days=[x for x in SCHEDULE if start<=date.fromisoformat(x["date"])<=end]
-    direct=[]; related=[]
-    for x in days:
-        c=CH[x["chapter"]]
-        direct.extend(x["focus"] if x["focus"] is not None else c["direct"])
-        related.extend(c["related"])
-    # Presentation preparation is this week's assigned review, not a new chapter.
-    if m["date"]=="2027-02-12":
-        for k in ["A1","A2","A3","A4","A5"]:direct.extend(CH[k]["direct"])
-    return list(dict.fromkeys(direct)),list(dict.fromkeys(related)),days
+   if st.button(label,key="nav"+v,type="primary" if SS.view==v else "secondary",use_container_width=True):go(v)
+
+def allowed():
+ return PIN_VALID and (not PIN_ENABLED or SS.member in MEMBERS)
 
 def show_calendar():
- st.subheader("스터디 계획표")
- cols=st.columns(2)
- for c,m in zip(cols,["01","02"]):
-  with c:
-   if st.button(f"2027년 {int(m)}월",key="month"+m,type="primary" if SS.month==m else "secondary",use_container_width=True):
-    SS.month=m;st.rerun()
- st.markdown("### 금요일 Zoom 주간 기출")
- zooms=[m for m in MEET if m["label"].startswith("Zoom") and m["date"][5:7]==SS.month]
- for i in range(0,len(zooms),2):
-  cs=st.columns(2)
-  for col,m in zip(cs,zooms[i:i+2]):
-   with col:
-    qs,rs,ds=meeting_questions(m)
-    scope_text=" · ".join(dict.fromkeys(CH[d["chapter"]]["book"]+" Ch "+str(CH[d["chapter"]]["num"]) for d in ds))
-    if m["date"]=="2027-02-12":scope_text+=" · 음성학 발표 범위"
-    box(f'<span class="tag">{m["date"][5:]} 금요일</span><h3>주간 기출 세트</h3><p>{esc(scope_text)}<br>우선 연결 {len(set(qs))}문항</p>')
-    if st.button("주간 문제풀이 시작",key="zoom-"+m["date"],type="primary",use_container_width=True):go("계획표",meeting=m["date"])
- st.markdown("### 날짜별 공부 범위")
- items=[(x["date"],"study",x) for x in SCHEDULE]+[(x["date"],"meeting",x) for x in MEET]
- items=sorted((x for x in items if x[0][5:7]==SS.month),key=lambda x:x[0])
- weeks={}
- for d,typ,x in items:
-  dd=date.fromisoformat(d);w=(dd-timedelta(days=(dd.weekday()+1)%7)).isoformat()
-  # Calendar rows start Sunday; all study days in this plan fall Mon–Fri.
-  weeks.setdefault(w,[]).append((d,typ,x))
- for w,entries in weeks.items():
-  st.markdown(f'<div class="week">{entries[0][0][5:]} ~ {entries[-1][0][5:]}</div>',unsafe_allow_html=True)
-  cols=st.columns(min(3,len(entries)))
-  for i,(d,typ,x) in enumerate(entries):
-   with cols[i%len(cols)]:
-    if typ=="study":
-     c=CH[x["chapter"]]; b=c["book"];count=len(x["focus"] if x["focus"] is not None else c["direct"])
-     box(f'{booktag(x["chapter"])} <span class="tag">{d[5:]} · {"월화수목금토일"[date.fromisoformat(d).weekday()]}</span><h3>{esc(x["label"])}</h3><p>{esc(c["title"])} · pp. {esc(x["scope"])}<br>우선 연결 {count}문항</p>')
-     if st.button("기출 풀기",key="day"+d,use_container_width=True):go("계획표",x["chapter"],d)
+ c1,c2,c3=st.columns([1,2.5,1])
+ with c1:
+  if st.button("‹ 1월",key="month01",disabled=SS.month=="01",use_container_width=True):SS.month="01";st.rerun()
+ with c2:box(f'2027년 {int(SS.month)}월',"monthtitle")
+ with c3:
+  if st.button("2월 ›",key="month02",disabled=SS.month=="02",use_container_width=True):SS.month="02";st.rerun()
+ box('<span class="legend pllt">📘 영교론</span><span class="legend tbp">📗 교방론</span><span class="legend acp">🎧 음성학</span><span class="legend cla">📕 영어학</span><span class="legend zoom">🎥 Zoom</span>',"legendrow")
+ rows=[]
+ if STORE and allowed():
+  try:rows=STORE.list_month("2027-"+SS.month)
+  except Exception:st.warning("제출 현황을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.")
+ counts={}
+ for r in rows:counts.setdefault(r["study_date"],[]).append(r)
+ month=int(SS.month)
+ with st.container(key="cal_grid"):
+  for col,label,idx in zip(st.columns(7),["일","월","화","수","목","금","토"],range(7)):
+   with col:box(label,"weekday "+("sun" if idx==0 else "sat" if idx==6 else ""))
+  for week in calendar.Calendar(firstweekday=6).monthdatescalendar(2027,month):
+   for col,dd in zip(st.columns(7),week):
+    with col:
+     ds=dd.isoformat()
+     if dd.month!=month:box(str(dd.day),"dayempty outside");continue
+     if ds in STUDY_BY_DATE:
+      d=STUDY_BY_DATE[ds];c=CH[d["chapter"]];b=c["book"]
+      compact=(f"Ch{c['num']}" if b!="CLA" else {"C2":"Phonetics","C3":"Phonology","C4":"Morphology","C5":d["label"],"C6":d["label"]}[d["chapter"]])
+      submitted=len(counts.get(ds,[]));has_late=any(submission_state(r,ds)=="지각" for r in counts.get(ds,[]))
+      emoji={"PLLT":"📘","TBP":"📗","ACP":"🎧","CLA":"📕"}[b]
+      label=f"{dd.day}\n{emoji} {compact}\n"+(f"{submitted}/3"+(" ⏰" if has_late else "") if allowed() else "🔒")
+      if st.button(label,key=f"cal_{b.lower()}_{ds}",use_container_width=True):go("계획표",d["chapter"],ds)
+     elif ds in MEET_BY_DATE:
+      m=MEET_BY_DATE[ds];zoom=ds in WEEKLY
+      label=f"{dd.day}\n"+("🎥 Zoom\n6문제" if zoom else "🎤 발표 준비")
+      if st.button(label,key=f"cal_{'zoom' if zoom else 'prep'}_{ds}",use_container_width=True):go("계획표",meeting=ds)
+     else:box(str(dd.day),"dayempty")
+ st.caption("날짜를 누르면 학습 범위와 PDF 제출함이 열립니다. · 마감 22:05 (한국 서울 기준 KST)")
+ st.caption("🎥 금요일: 주간 선별 기출 6문제 · ⏰ 지각 제출 포함")
+ if not STORE:st.warning("제출 저장소에 연결하지 못했습니다. 설정을 확인해 주세요.")
+
+def submission_panel(day):
+ st.markdown("### 📎 요약본 제출함")
+ if not allowed():st.info("멤버 로그인 후 제출 및 열람할 수 있어요.");return
+ if not STORE:st.error("제출 저장소에 연결할 수 없습니다.");return
+ try:rows=STORE.day(day)
+ except Exception:st.error("제출 현황을 불러오지 못했습니다.");return
+ now=now_seoul()
+ box(f'⏰ <b>{day[5:]} 22:05까지</b> · 서울 시간(KST)<br><small>현재 {now.strftime("%Y-%m-%d %H:%M:%S")} · 22:06부터 지각</small>',"deadline")
+ c1,c2,c3=st.columns(3)
+ for col,n in zip((c1,c2,c3),MEMBERS):
+  r=rows.get(n);state=submission_state(r,day,now)
+  cls={"제출 완료":"ok","지각":"late","미제출":"missing","제출 전":""}[state]
+  when=stamp(r["submitted_at"]).strftime("%m/%d %H:%M:%S") if r else "아직 파일 없음"
+  with col:
+   box(f'<div class="animal">{AVATARS[n]}</div><div class="name">{n}</div><span class="pill {cls}">{state}</span><small>{when}</small>',"membercard")
+   if r and st.button("PDF 열람",key=f"read-{day}-{n}",use_container_width=True):SS.selected_pdf=(day,n)
+ if SS.member:
+  own=rows.get(SS.member)
+  with st.form(f"submit-{day}-{SS.member}",clear_on_submit=True):
+   st.markdown(f"**{AVATARS[SS.member]} {SS.member} 요약본**")
+   upload=st.file_uploader("PDF 파일 (최대 20MB)",type=["pdf"],key=f"up-{day}-{SS.member}")
+   if own:st.caption("다시 제출하면 최신 파일로 교체되며, 교체 시각을 기준으로 지각 여부를 표시합니다.")
+   if st.form_submit_button("PDF 다시 제출" if own else "PDF 제출하기",type="primary",use_container_width=True):
+    if upload is None:st.warning("먼저 PDF 파일을 선택하세요.")
     else:
-     box(f'<span class="tag">{d[5:]}</span><h3>{esc(x["label"])}</h3><p>관련 범위 통합 복습</p>')
-     if st.button("주간 문제풀이" if x["label"].startswith("Zoom") else "복습하기",key="meet"+d,use_container_width=True):go("계획표",meeting=d)
- box("계획표 메모: 과제 제출 22:00–22:05 · 음성학 Ch 1 Sound Waves 및 p.23 생략. 발표 준비와 Zoom은 관련 챕터 복습으로 연결했습니다.","note")
+     try:
+      row=STORE.submit(day,SS.member,upload.name,upload.getvalue())
+      SS.submit_notice=f"{SS.member} · {submission_state(row,day)}"
+      st.rerun()
+     except ValueError as e:st.error(str(e))
+     except Exception:st.error("저장에 실패했습니다. 연결을 확인하고 다시 시도해 주세요.")
+ else:st.info("상단에서 본인의 이름을 선택한 뒤 제출해 주세요.")
+ if SS.get("submit_notice"):
+  st.success(SS.pop("submit_notice"))
+ if st.button("↻ 제출 현황 새로고침",key="refresh-"+day,use_container_width=True):st.rerun()
+ if SS.selected_pdf and SS.selected_pdf[0]==day:
+  n=SS.selected_pdf[1]
+  try:r=STORE.load(day,n)
+  except Exception:r=None;st.error("PDF를 불러오지 못했습니다.")
+  if r:
+   st.markdown(f"#### {AVATARS[n]} {n} · 제출 PDF")
+   st.caption(f'{r["filename"]} · {r["page_count"]}페이지 · 최초 제출 {stamp(r["first_submitted_at"]).strftime("%m/%d %H:%M:%S")}')
+   raw=bytes(r["pdf"])
+   st.download_button("⬇ 제출 PDF 다운로드",raw,file_name=r["filename"],mime="application/pdf",key=f"download-{day}-{n}",use_container_width=True)
+   page=st.number_input("미리보기 페이지",min_value=1,max_value=r["page_count"],value=1,key=f"preview-{day}-{n}-{r['submitted_at']}")
+   try:
+    with fitz.open(stream=raw,filetype="pdf") as pdf:st.image(pdf[page-1].get_pixmap(matrix=fitz.Matrix(1.6,1.6),alpha=False).tobytes("png"),width="stretch")
+   except Exception:st.warning("미리보기 실패. PDF 파일을 다운로드하여 확인하세요.")
+   if st.button("미리보기 닫기",key="close-preview"):SS.selected_pdf=None;st.rerun()
 def show_books():
  st.subheader("원서별 챕터")
  for b,(name,title,emoji) in BOOKS.items():
@@ -201,22 +298,43 @@ def chapter_view():
   direct=d["focus"];extra=c["direct"]
   box("이 날짜의 세부 범위와 우선 연결한 문항입니다. 챕터의 나머지 문항도 확장 문제로 열 수 있습니다.","note")
  else:direct=c["direct"];extra=[]
- list_questions(direct,c["related"],extra)
+ if d:
+  submission_panel(d["date"])
+  if allowed():
+   with st.expander("📝 해당 챕터 기출문제 보기"):list_questions(direct,c["related"],extra)
+ elif allowed():list_questions(direct,c["related"],extra)
 def meeting_view():
- m=next(x for x in MEET if x["date"]==SS.meeting)
- if st.button("← 계획표",key="backmeeting"):go("계획표")
- box(f'<h3>{esc(m["label"])}</h3><p>{esc(m["date"])} · {esc(" / ".join(CH[k]["book"]+" Ch "+str(CH[k]["num"]) for k in m["chapters"]))}</p>')
- direct,related,days=meeting_questions(m)
- if m["label"].startswith("Zoom"):
-  box("금요일 문제풀이용 · 이번 주 월~목 학습 범위에서 중복 문항을 제거했습니다. 직접 대응 문항이 없거나 부족한 영역은 인접 문제를 별도로 제공합니다.","note")
-  if days:
-   for d in days:
-    c=CH[d["chapter"]];st.caption(f'{d["date"][5:]} · {c["book"]} {d["label"]} · pp. {d["scope"]}')
-  if m["date"]=="2027-02-12":st.caption("음성학 발표 준비 범위(ACP Ch 1–5)도 포함")
-  if direct and st.button(f"첫 문제부터 순서대로 풀기 · {len(direct)}문항",type="primary",use_container_width=True):
-   SS.last_list=direct;SS.question=direct[0];st.rerun()
- list_questions(direct,related)
+ m=MEET_BY_DATE[SS.meeting];day=m["date"]
+ if st.button("← 달력",key="backmeeting"):go("계획표")
+ if day not in WEEKLY:
+  box(f'<span class="tag">🎤 {day[5:]}</span><h3>{esc(m["label"])}</h3><p>{esc(" / ".join(CH[k]["book"]+" Ch "+str(CH[k]["num"]) for k in m["chapters"]))}</p>')
+  submission_panel(day)
+  with st.expander("관련 기출"):
+   list_questions([q for k in m["chapters"] for q in CH[k]["direct"]],[q for k in m["chapters"] for q in CH[k]["related"]])
+  return
+ w=WEEKLY[day];six=question_ids(day)
+ box(f'<span class="tag">🎥 {day[5:]} 금요일</span><h3>Zoom 주간 기출 6문제</h3><p>{esc(w["scope"])}</p><p>{esc(w["note"])}</p>')
+ if not allowed():st.info("멤버 로그인 후 기출 PDF를 열람할 수 있습니다.");return
+ path=ROOT/"data/weekly_pdfs"/f"Zoom_{day}_6_questions.pdf"
+ try:
+  problem_pdf=path.read_bytes() if path.is_file() else build_pdf(day,BY_ID,qsource)
+  st.download_button("📥 문제 6개 모음 PDF 다운로드",problem_pdf,file_name=f"Zoom_{day}_6_questions.pdf",mime="application/pdf",type="primary",use_container_width=True)
+ except FileNotFoundError:
+  st.warning("기출 원본 PDF를 사이드바에서 업로드하면 문제 PDF를 만들 수 있어요.")
+ except Exception:
+  st.error("문제 PDF를 생성하지 못했습니다.")
+ if st.button("▶ 첫 문제부터 풀기",key="firstweek",use_container_width=True):
+  SS.last_list=six;SS.question=six[0];st.rerun()
+ count=0
+ for group,ids in w["groups"]:
+  st.markdown(f"#### {group} · 3문제")
+  for qid in ids:
+   count+=1;q=BY_ID[qid]
+   if st.button(f"{count}. {q['title']}  {status_icon(qid)}",key="weekly-"+qid,use_container_width=True):
+    SS.last_list=six;SS.question=qid;st.rerun()
+ st.caption("문제 PDF에는 해설이 들어가지 않습니다. 앱에서 문항을 열고 해설 보기 버튼을 누르세요.")
 def question_view():
+ if not allowed():st.info("멤버 로그인 후 열람할 수 있습니다.");return
  q=BY_ID[SS.question]
  if st.button("← 문제 목록",key="backquestion"):SS.question=None;st.rerun()
  box(f'<span class="tag">{esc(q["category_name"])}</span><span class="tag">{status_icon(q["id"])}</span><h2>{esc(q["title"])}</h2><p>{esc(q["category_name"])} · 원문 문제</p>',"questionhead")
@@ -255,6 +373,8 @@ def question_view():
 
 with st.sidebar:
  st.header("학습 자료")
+ st.caption("공유 DB: PostgreSQL" if DB_URL else "저장소: 로컬 SQLite (같은 실행 서버에서 공유)")
+ if not PIN_ENABLED:st.caption("이름 선택 방식입니다. 온라인 공유 시 비밀번호를 설정하세요.")
  st.caption("개인 학습용 PDF만 사용하세요. 공개 레포지토리에 올리지 마세요.")
  uploaded=st.file_uploader("해설 PDF 올리기 (선택)",type=["pdf"],accept_multiple_files=True)
  for f in uploaded:
@@ -274,11 +394,15 @@ if SS.question:question_view()
 elif SS.chapter:chapter_view()
 elif SS.meeting:meeting_view()
 elif SS.view=="계획표":show_calendar()
-elif SS.view=="원서 챕터":show_books()
+elif SS.view=="원서 챕터":
+ if allowed():show_books()
+ else:st.info("멤버 로그인 후 열람할 수 있습니다.")
 elif SS.view=="전체 기출":
+ if not allowed():st.info("멤버 로그인 후 열람할 수 있습니다.");st.stop()
  st.subheader("전체 기출문제")
  categories=st.multiselect("출제 분야",[v for v in dict.fromkeys(q["category_name"] for q in DATA)],default=[])
  list_questions([q["id"] for q in DATA if not categories or q["category_name"] in categories])
 elif SS.view=="복습함":
+ if not allowed():st.info("멤버 로그인 후 열람할 수 있습니다.");st.stop()
  st.subheader("다시 볼 문제")
  list_questions([q["id"] for q in DATA if SS.status.get(q["id"])=="review"])
