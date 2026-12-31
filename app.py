@@ -9,7 +9,7 @@ from weekly_sets import WEEKLY, question_ids
 from weekly_download import load_weekly_pdf, filename as weekly_filename
 
 ROOT=Path(__file__).resolve().parent
-st.set_page_config(page_title="세 사람의 임용 스터디",page_icon="🌷",layout="wide",initial_sidebar_state="collapsed")
+st.set_page_config(page_title="E.T. 👽",page_icon="👽",layout="wide",initial_sidebar_state="collapsed")
 DATA=json.loads((ROOT/"data/questions.json").read_text(encoding="utf-8"))
 PLAN=json.loads((ROOT/"data/plan.json").read_text(encoding="utf-8"))
 CH=PLAN["chapters"]; SCHEDULE=PLAN["schedule"]; MEET=PLAN["meetings"]
@@ -137,7 +137,7 @@ def material(pdf_bytes,page,bbox,extra_pages,answer=False):
 def booktag(key):
  c=CH[key]; b=c["book"];return f'<span class="tag {b.lower()}">{BOOKS[b][0]} · {b}</span>'
 def show_header():
- box('<div><h1>🌷 세 사람의 임용 스터디</h1><p>2027 · 1–2월</p></div><div class="friends"><span class="face">🐰</span><span class="face">🐻</span><span class="face">🐱</span></div>',"hero")
+ box('<div><h1>E.T. 👽</h1><p>2027 · 1–2월</p></div><div class="friends"><span class="face">🐰</span><span class="face">🐻</span><span class="face">🐱</span></div>',"hero")
  if not PIN_VALID:
   st.error("공유 서버는 세 멤버의 MEMBER_PINS 설정이 필요합니다.")
  elif PIN_ENABLED:
