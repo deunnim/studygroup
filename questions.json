@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "sla-1",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 10번 (4점)",
+    "year": 2027,
+    "topic": "관계절 습득 순서(접근 가능성 위계)",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-2",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 8번 (4점)",
+    "year": 2025,
+    "topic": "중간언어 일탈 유형",
+    "bbox": [
+      60.75,
+      88.5,
+      285.0,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-3",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 2번 (2점)",
+    "year": 2024,
+    "topic": "입력의 현저성(salience)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      630.75
+    ]
+  },
+  {
+    "id": "sla-4",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 1번 (2점)",
+    "year": 2023,
+    "topic": "U자형 발달과 퇴행(backsliding)",
+    "bbox": [
+      30.75,
+      93.75,
+      315.0,
+      690.0
+    ]
+  },
+  {
+    "id": "sla-5",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 10번 (4점)",
+    "year": 2023,
+    "topic": "L2 요청 화행의 발달 단계",
+    "bbox": [
+      63.75,
+      88.5,
+      282.75,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-6",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 9번 (4점)",
+    "year": 2022,
+    "topic": "학습 전략: 인지 전략과 사회 전략",
+    "bbox": [
+      89.25,
+      88.5,
+      256.5,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "sla-7",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 11번 (4점)",
+    "year": 2022,
+    "topic": "반응적·선제적 형태 초점(focus on form)",
+    "bbox": [
+      103.5,
+      88.5,
+      243.0,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "sla-8",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 10번 (4점)",
+    "year": 2021,
+    "topic": "외국인 말투(foreigner talk)의 문법 조정",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      648.75
+    ]
+  },
+  {
+    "id": "sla-9",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 7번 (4점)",
+    "year": 2021,
+    "topic": "의문문 발달 단계",
+    "bbox": [
+      62.25,
+      88.5,
+      283.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-10",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 3번 (2점)",
+    "year": 2020,
+    "topic": "화용 능력과 상황의 격식성(formality)",
+    "bbox": [
+      66.0,
+      88.5,
+      280.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-11",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 4번 (4점)",
+    "year": 2020,
+    "topic": "의미 협상 루틴: response 와 reaction to response",
+    "bbox": [
+      53.25,
+      88.5,
+      292.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-12",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 1번 (2점)",
+    "year": 2019,
+    "topic": "학습 양식: 운동감각형(kinesthetic)",
+    "bbox": [
+      90.75,
+      88.5,
+      255.75,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-13",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 3번 (2점)",
+    "year": 2019,
+    "topic": "교정적 피드백: 유도(elicitation)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      593.25
+    ]
+  },
+  {
+    "id": "sla-14",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 11번 (4점)",
+    "year": 2019,
+    "topic": "부정적 전이: 간섭(부정 의문문 대답)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      594.75
+    ]
+  },
+  {
+    "id": "sla-15",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2019학년도 전공B 4번 (4점)",
+    "year": 2019,
+    "topic": "의사소통 전략: 회피·권위 호소·단어 조어",
+    "bbox": [
+      93.75,
+      88.5,
+      252.0,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-16",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 1번 (2점)",
+    "year": 2018,
+    "topic": "우연적 학습(incidental learning)",
+    "bbox": [
+      32.25,
+      93.75,
+      313.4999694824219,
+      690.0
+    ]
+  },
+  {
+    "id": "sla-17",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 7번 (2점)",
+    "year": 2018,
+    "topic": "근접 발달 영역(ZPD)",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      574.5
+    ]
+  },
+  {
+    "id": "sla-18",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2017학년도 전공B 4번 (4점)",
+    "year": 2017,
+    "topic": "의미 협상 전략: 명료화 요청·이해 확인",
+    "bbox": [
+      45.75,
+      88.5,
+      300.0,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-19",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 8번 (2점)",
+    "year": 2016,
+    "topic": "칭찬 응답 화행과 사회언어학적 능력",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      683.2500610351562
+    ]
+  },
+  {
+    "id": "sla-20",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 12번 (4점)",
+    "year": 2016,
+    "topic": "교정적 피드백: recast vs metalinguistic",
+    "bbox": [
+      32.25,
+      93.75,
+      312.75,
+      690.0
+    ]
+  },
+  {
+    "id": "sla-21",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 서술형 2번 (5점)",
+    "year": 2015,
+    "topic": "의미 협상의 uptake 와 우회적 표현",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      675.0
+    ]
+  },
+  {
+    "id": "sla-22",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 8번 (2점)",
+    "year": 2014,
+    "topic": "학습자 오류의 원인: 과잉일반화",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      511.5
+    ]
+  },
+  {
+    "id": "sla-23",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 서술형 2번 (3점)",
+    "year": 2014,
+    "topic": "요청 대화의 연쇄 이탈과 명료화 요구",
+    "bbox": [
+      36.75,
+      93.75,
+      309.0000305175781,
+      689.9999389648438
+    ]
+  },
+  {
+    "id": "sla-24",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 17번 (2점)",
+    "year": 2013,
+    "topic": "용법 기반 학습관의 교육적 함의",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      632.2500610351562
+    ]
+  },
+  {
+    "id": "sla-25",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 36번 (2점)",
+    "year": 2013,
+    "topic": "사회문화 이론(SCT)과 이민자 학습자",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "sla-26",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 25,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 15번 (2점)",
+    "year": 2012,
+    "topic": "교사 신념과 학생 반응: 정의적 여과기",
+    "bbox": [
+      63.0,
+      88.5,
+      282.75,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "sla-27",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 26,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 17번 (2.5점)",
+    "year": 2012,
+    "topic": "교정적 피드백: 고쳐 말하기와 명료화 요구",
+    "bbox": [
+      38.25,
+      93.75,
+      307.5,
+      690.0
+    ]
+  },
+  {
+    "id": "sla-28",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 27,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 16번 (2점)",
+    "year": 2011,
+    "topic": "대조분석과 담화 기반 문법 지도",
+    "bbox": [
+      34.5,
+      93.75,
+      311.25,
+      690.0
+    ]
+  },
+  {
+    "id": "sla-29",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 28,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 20번 (2.5점)",
+    "year": 2011,
+    "topic": "과거시제 오류와 SLA 이론별 해석",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      621.0
+    ]
+  },
+  {
+    "id": "sla-30",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 29,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 28번 (2점)",
+    "year": 2011,
+    "topic": "교실 상호작용: recast 와 uptake",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      610.5
+    ]
+  },
+  {
+    "id": "sla-31",
+    "category": "sla",
+    "category_name": "SLA",
+    "file": "중등 임용 기출문제 · 영어_SLA_해설(1).pdf",
+    "page": 30,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 15번 (1.5점)",
+    "year": 2010,
+    "topic": "학습 일지로 본 학습 전략(Oxford)",
+    "bbox": [
+      48.0,
+      88.5,
+      297.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-1",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 4번 (4점)",
+    "year": 2027,
+    "topic": "쓰기 불안 원인과 과제 수정",
+    "bbox": [
+      65.25,
+      88.5,
+      280.5,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-2",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 5번 (4점)",
+    "year": 2027,
+    "topic": "유창성 측정: 휴지와 수정",
+    "bbox": [
+      54.0,
+      88.5,
+      292.5,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-3",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 9번 (4점)",
+    "year": 2027,
+    "topic": "장르 중심 접근의 5단계",
+    "bbox": [
+      99.0,
+      88.5,
+      246.75,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "methods-4",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 1번 (2점)",
+    "year": 2026,
+    "topic": "쓰기 피드백 기법: reformulation",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      595.5
+    ]
+  },
+  {
+    "id": "methods-5",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 12번 (4점)",
+    "year": 2026,
+    "topic": "초분절 요소 인식 활동 선정",
+    "bbox": [
+      107.25,
+      88.5,
+      238.5,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-6",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2026학년도 전공B 5번 (4점)",
+    "year": 2026,
+    "topic": "말하기 향상 에듀테크 제품 선정",
+    "bbox": [
+      101.25,
+      88.5,
+      244.5,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "methods-7",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 12번 (4점)",
+    "year": 2025,
+    "topic": "메타인지 읽기 전략(MARSI)",
+    "bbox": [
+      87.0,
+      88.5,
+      258.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-8",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2025학년도 전공B 7번 (4점)",
+    "year": 2025,
+    "topic": "듣기 수업 지도안 수정: 반영된 조언",
+    "bbox": [
+      96.75,
+      88.5,
+      249.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-9",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 8번 (4점)",
+    "year": 2024,
+    "topic": "듣기 전략: 미시·거시 전략",
+    "bbox": [
+      60.75,
+      88.5,
+      285.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-10",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 9번 (4점)",
+    "year": 2023,
+    "topic": "독서 모둠 역할과 그래픽 조직자",
+    "bbox": [
+      115.5,
+      88.5,
+      230.25,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-11",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 6번 (4점)",
+    "year": 2023,
+    "topic": "말하기 수업 문제: 불균등 참여와 모국어 사용",
+    "bbox": [
+      110.25,
+      88.5,
+      236.25,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "methods-12",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 7번 (4점)",
+    "year": 2023,
+    "topic": "쓰기 피드백 후 수정 영역",
+    "bbox": [
+      73.5,
+      88.5,
+      272.25,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-13",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 10번 (4점)",
+    "year": 2023,
+    "topic": "어휘 지도: 연어와 문법",
+    "bbox": [
+      64.5,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-14",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 2번 (2점)",
+    "year": 2022,
+    "topic": "언어 기능 통합 접근(integrated-skills)",
+    "bbox": [
+      28.5,
+      93.75,
+      316.5,
+      690.0
+    ]
+  },
+  {
+    "id": "methods-15",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 8번 (4점)",
+    "year": 2022,
+    "topic": "상향식·하향식 처리 모두 연습하는 차시",
+    "bbox": [
+      63.75,
+      88.5,
+      282.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-16",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 7번 (4점)",
+    "year": 2022,
+    "topic": "장르 중심 쓰기: context·content·construction",
+    "bbox": [
+      108.0,
+      88.5,
+      237.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-17",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 6번 (4점)",
+    "year": 2021,
+    "topic": "쓰기 자기 수정 체크리스트",
+    "bbox": [
+      57.75,
+      88.5,
+      288.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-18",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 1번 (2점)",
+    "year": 2020,
+    "topic": "어휘 지식의 깊이(depth)",
+    "bbox": [
+      32.25,
+      93.75,
+      313.4999694824219,
+      690.0
+    ]
+  },
+  {
+    "id": "methods-19",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 5번 (4점)",
+    "year": 2020,
+    "topic": "담화 조직 표현: 후방조응어·완화어",
+    "bbox": [
+      51.75,
+      88.5,
+      294.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-20",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 10번 (4점)",
+    "year": 2020,
+    "topic": "읽기 지도: 개요 작성(outlining)",
+    "bbox": [
+      117.0,
+      88.5,
+      228.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-21",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 14번 (4점)",
+    "year": 2019,
+    "topic": "과정 중심 쓰기 제안 미이행",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      662.25
+    ]
+  },
+  {
+    "id": "methods-22",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 6번 (2점)",
+    "year": 2017,
+    "topic": "신속 읽기: skimming 과 scanning",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      540.0
+    ]
+  },
+  {
+    "id": "methods-23",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 7번 (2점)",
+    "year": 2017,
+    "topic": "발음 지도: 최소대립쌍(minimal pairs)",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      585.0
+    ]
+  },
+  {
+    "id": "methods-24",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 13번 (4점)",
+    "year": 2017,
+    "topic": "F. Smith: 직렬 처리 비판과 문맥의 역할",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      534.75
+    ]
+  },
+  {
+    "id": "methods-25",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 1번 (2점)",
+    "year": 2016,
+    "topic": "학습 전략(strategies) 훈련과 학습 일지",
+    "bbox": [
+      39.0,
+      93.75,
+      306.75,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "methods-26",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 25,
+    "extra_pages": [],
+    "title": "2016학년도 전공B 3번 (4점)",
+    "year": 2016,
+    "topic": "쓰기 수업: 스키마 활성화와 담화 표지",
+    "bbox": [
+      65.25,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-27",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 26,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 4번 (2점)",
+    "year": 2015,
+    "topic": "말하기 기능: 정보 교류적 기능",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      645.0
+    ]
+  },
+  {
+    "id": "methods-28",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 27,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 5번 (2점)",
+    "year": 2015,
+    "topic": "다독(extensive reading)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      654.0
+    ]
+  },
+  {
+    "id": "methods-29",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 28,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 9번 (2점)",
+    "year": 2014,
+    "topic": "쓰기 수업 목표: 시간 표현·동료 피드백",
+    "bbox": [
+      37.5,
+      93.75,
+      308.25,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "methods-30",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 29,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 10번 (2점)",
+    "year": 2014,
+    "topic": "사고 구술에 나타난 읽기 전략: inferencing",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      501.0
+    ]
+  },
+  {
+    "id": "methods-31",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 30,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 16번 (1.5점)",
+    "year": 2013,
+    "topic": "어휘 지도: 연어(collocation)와 코퍼스",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      540.75
+    ]
+  },
+  {
+    "id": "methods-32",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 31,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 19번 (2점)",
+    "year": 2013,
+    "topic": "듣기 수업 절차 분석",
+    "bbox": [
+      48.0,
+      88.5,
+      298.5,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-33",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 32,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 21번 (1.5점)",
+    "year": 2013,
+    "topic": "블로그 쓰기 과제와 CMC",
+    "bbox": [
+      32.25,
+      93.75,
+      312.75,
+      689.9999389648438
+    ]
+  },
+  {
+    "id": "methods-34",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 33,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 22번 (2점)",
+    "year": 2013,
+    "topic": "읽기 수업: 섞인 두 글 분리하기",
+    "bbox": [
+      60.0,
+      88.5,
+      286.5,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-35",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 34,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 23번 (2점)",
+    "year": 2013,
+    "topic": "쓰기 지도 설문 결과 해석",
+    "bbox": [
+      48.75,
+      88.5,
+      297.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-36",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 35,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 24번 (2점)",
+    "year": 2013,
+    "topic": "쓰기 피드백: 내용 피드백과 오류 부호",
+    "bbox": [
+      63.75,
+      88.5,
+      282.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-37",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 36,
+    "extra_pages": [],
+    "title": "2013학년도 2차 1교시 1번 (30점)",
+    "year": 2013,
+    "topic": "듣기 자료의 진정성(authenticity)과 dictogloss",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      673.5
+    ]
+  },
+  {
+    "id": "methods-38",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 37,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 20번 (2.5점)",
+    "year": 2012,
+    "topic": "하향식 듣기 신념과 맞지 않는 단계",
+    "bbox": [
+      49.5,
+      88.5,
+      297.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-39",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 38,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 24번 (2점)",
+    "year": 2012,
+    "topic": "발음 지도 절차: 문장 강세와 통제에서 자동화로",
+    "bbox": [
+      64.5,
+      88.5,
+      282.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-40",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 39,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 25번 (2점)",
+    "year": 2012,
+    "topic": "그림·핵심어를 활용한 다시 쓰기와 교정",
+    "bbox": [
+      35.25,
+      93.75,
+      309.75,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "methods-41",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 40,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 27번 (2점)",
+    "year": 2012,
+    "topic": "교복 주제 통합 읽기 활동 분석",
+    "bbox": [
+      45.75,
+      88.5,
+      300.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-42",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 41,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 29번 (2점)",
+    "year": 2012,
+    "topic": "어휘 지도: 연어와 다의어",
+    "bbox": [
+      42.75,
+      88.5,
+      303.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-43",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 42,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 17번 (2점)",
+    "year": 2011,
+    "topic": "3단계 읽기 수업 분석",
+    "bbox": [
+      34.5,
+      93.75,
+      311.25,
+      689.9999389648438
+    ]
+  },
+  {
+    "id": "methods-44",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 43,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 22번 (2.5점)",
+    "year": 2011,
+    "topic": "듣기 의미 구성 지도와 스키마",
+    "bbox": [
+      60.0,
+      88.5,
+      285.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-45",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 44,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 25번 (1.5점)",
+    "year": 2011,
+    "topic": "어휘 지도: word web 활동",
+    "bbox": [
+      54.75,
+      88.5,
+      291.0,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-46",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 45,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 29번 (1.5점)",
+    "year": 2011,
+    "topic": "최소대립쌍 발음 활동",
+    "bbox": [
+      54.75,
+      88.5,
+      291.75,
+      689.25
+    ]
+  },
+  {
+    "id": "methods-47",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 46,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 16번 (2.5점)",
+    "year": 2010,
+    "topic": "동료 피드백 대화 분석(의미 협상)",
+    "bbox": [
+      40.5,
+      93.75,
+      305.25,
+      690.0
+    ]
+  },
+  {
+    "id": "methods-48",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 47,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 22번 (2점)",
+    "year": 2010,
+    "topic": "반복 듣기-요약하기 활동 분석",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      585.75
+    ]
+  },
+  {
+    "id": "methods-49",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 48,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 24번 (2점)",
+    "year": 2010,
+    "topic": "문법 활동 비교: 입력 강화",
+    "bbox": [
+      39.0,
+      93.75,
+      306.75,
+      690.0
+    ]
+  },
+  {
+    "id": "methods-50",
+    "category": "methods",
+    "category_name": "교방론",
+    "file": "중등 임용 기출문제 · 영어_교방론_해설(1).pdf",
+    "page": 49,
+    "extra_pages": [],
+    "title": "2010학년도 2차 1교시 1번 (30점)",
+    "year": 2010,
+    "topic": "작문 피드백과 교정 부호(correction symbols)",
+    "bbox": [
+      28.5,
+      69.0,
+      320.25,
+      411.0
+    ]
+  },
+  {
+    "id": "curriculum-1",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 4번 (2점)",
+    "year": 2027,
+    "topic": "읽기 자료의 glosses",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      615.0
+    ]
+  },
+  {
+    "id": "curriculum-2",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 12번 (4점)",
+    "year": 2027,
+    "topic": "2022 개정: 이해와 표현의 통합",
+    "bbox": [
+      103.5,
+      88.5,
+      243.0,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "curriculum-3",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 2번 (2점)",
+    "year": 2026,
+    "topic": "교육과정 개발의 상황 분석",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      683.2500610351562
+    ]
+  },
+  {
+    "id": "curriculum-4",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 7번 (4점)",
+    "year": 2026,
+    "topic": "보조 자료 설계 원칙 적용",
+    "bbox": [
+      102.0,
+      88.5,
+      244.5,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-5",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 3번 (2점)",
+    "year": 2025,
+    "topic": "교재 각색 기법: modifying",
+    "bbox": [
+      54.75,
+      88.5,
+      291.75,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-6",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 11번 (4점)",
+    "year": 2024,
+    "topic": "다층 실러버스 구성 요소 점검",
+    "bbox": [
+      87.0,
+      88.5,
+      258.75,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-7",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 8번 (4점)",
+    "year": 2023,
+    "topic": "교재 변형(adaptation)의 목적",
+    "bbox": [
+      60.0,
+      88.5,
+      285.75,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-8",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 1번 (2점)",
+    "year": 2021,
+    "topic": "실물 자료(realia)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      628.5
+    ]
+  },
+  {
+    "id": "curriculum-9",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 9번 (4점)",
+    "year": 2021,
+    "topic": "성취기준과 수업 절차 연계",
+    "bbox": [
+      102.0,
+      88.5,
+      244.5,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-10",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 12번 (4점)",
+    "year": 2021,
+    "topic": "코퍼스 기반 사전: 연어와 사용 맥락",
+    "bbox": [
+      83.25,
+      88.5,
+      263.25,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "curriculum-11",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 2번 (2점)",
+    "year": 2020,
+    "topic": "교육과정 설계 첫 단계: 요구 분석",
+    "bbox": [
+      47.25,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-12",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 2번 (2점)",
+    "year": 2020,
+    "topic": "교재 평가 기준: 진정성(authenticity)",
+    "bbox": [
+      45.75,
+      88.5,
+      300.0,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-13",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2017학년도 전공B 2번 (4점)",
+    "year": 2017,
+    "topic": "교재 각색: personalize, adding·reordering",
+    "bbox": [
+      57.0,
+      88.5,
+      288.75,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-14",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 7번 (2점)",
+    "year": 2016,
+    "topic": "세계 영어(World Englishes)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      680.25
+    ]
+  },
+  {
+    "id": "curriculum-15",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2016학년도 전공B 1번 (4점)",
+    "year": 2016,
+    "topic": "요구 분석 기반 과정 설계와 과정 평가",
+    "bbox": [
+      74.25,
+      88.5,
+      272.25,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "curriculum-16",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 2번 (2점)",
+    "year": 2015,
+    "topic": "수준별 교재 각색: 통사적·어휘적 수정",
+    "bbox": [
+      38.25,
+      93.75,
+      307.5,
+      689.9999389648438
+    ]
+  },
+  {
+    "id": "curriculum-17",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 서술형 3번 (3점)",
+    "year": 2014,
+    "topic": "의사소통 중심 교사를 위한 교재 선정",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.2499694824219,
+      516.75
+    ]
+  },
+  {
+    "id": "curriculum-18",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 18번 (2점)",
+    "year": 2013,
+    "topic": "교수요목 비교: 주제·기능 vs 구조",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      657.75
+    ]
+  },
+  {
+    "id": "curriculum-19",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 20번 (2점)",
+    "year": 2013,
+    "topic": "교재 평가표 해석(가중치·점수)",
+    "bbox": [
+      63.0,
+      88.5,
+      282.75,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-20",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 16번 (2점)",
+    "year": 2012,
+    "topic": "교수요목 비교: 결과 중심 vs 과정 중심",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      516.0
+    ]
+  },
+  {
+    "id": "curriculum-21",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 18번 (1.5점)",
+    "year": 2012,
+    "topic": "교재 평가표 해석",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2500305175781,
+      613.5
+    ]
+  },
+  {
+    "id": "curriculum-22",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 15번 (2점)",
+    "year": 2011,
+    "topic": "교재 평가와 보충 자료 선정",
+    "bbox": [
+      53.25,
+      88.5,
+      293.25,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-23",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 24번 (2점)",
+    "year": 2011,
+    "topic": "구조적 교수요목과 기능적 교수요목",
+    "bbox": [
+      36.0,
+      93.75,
+      309.75,
+      689.9999389648438
+    ]
+  },
+  {
+    "id": "curriculum-24",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 23번 (1.5점)",
+    "year": 2010,
+    "topic": "immersion·adjunct·TBLT 구분",
+    "bbox": [
+      45.75,
+      88.5,
+      300.0,
+      689.25
+    ]
+  },
+  {
+    "id": "curriculum-25",
+    "category": "curriculum",
+    "category_name": "영교개",
+    "file": "중등 임용 기출문제 · 영어_영교개_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 29번 (2점)",
+    "year": 2010,
+    "topic": "교재 평가표 해석",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      621.75
+    ]
+  },
+  {
+    "id": "assessment-1",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 1번 (2점)",
+    "year": 2027,
+    "topic": "시험 개발 단계: item analysis",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      688.5000610351562
+    ]
+  },
+  {
+    "id": "assessment-2",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 8번 (4점)",
+    "year": 2026,
+    "topic": "평가 명세표와 문항의 불일치(타당도)",
+    "bbox": [
+      83.25,
+      88.5,
+      262.5,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-3",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2026학년도 전공B 6번 (4점)",
+    "year": 2026,
+    "topic": "쓰기 평가 피드백과 학생 글의 불일치",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-4",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 4번 (2점)",
+    "year": 2025,
+    "topic": "채점자 간 신뢰도(inter-rater reliability)",
+    "bbox": [
+      64.5,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-5",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 9번 (4점)",
+    "year": 2025,
+    "topic": "말하기 평가 원리: 진정성·명료성",
+    "bbox": [
+      46.5,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-6",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 1번 (2점)",
+    "year": 2024,
+    "topic": "평가 원리: 실용도(practicality)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      659.25
+    ]
+  },
+  {
+    "id": "assessment-7",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2024학년도 전공B 6번 (4점)",
+    "year": 2024,
+    "topic": "문항 분석 해석(IF, 변별도, 알파, 공인타당도)",
+    "bbox": [
+      78.0,
+      88.5,
+      267.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-8",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 4번 (2점)",
+    "year": 2023,
+    "topic": "컴퓨터 적응형 시험(CAT)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      545.25
+    ]
+  },
+  {
+    "id": "assessment-9",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 11번 (4점)",
+    "year": 2023,
+    "topic": "선택형 문항 작성 지침에 따른 수정",
+    "bbox": [
+      110.25,
+      88.5,
+      235.5,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "assessment-10",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 1번 (2점)",
+    "year": 2022,
+    "topic": "시험이 교수·학습에 미치는 영향(washback)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      670.5
+    ]
+  },
+  {
+    "id": "assessment-11",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 10번 (4점)",
+    "year": 2022,
+    "topic": "평가 목적에 맞는 쓰기 시험 선택",
+    "bbox": [
+      114.0,
+      88.5,
+      231.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-12",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 8번 (4점)",
+    "year": 2021,
+    "topic": "CAF: 유창성과 복잡성",
+    "bbox": [
+      37.5,
+      93.75,
+      307.5,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "assessment-13",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 1번 (2점)",
+    "year": 2021,
+    "topic": "채점자 내 신뢰도(intra-rater reliability)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      684.75
+    ]
+  },
+  {
+    "id": "assessment-14",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 9번 (4점)",
+    "year": 2021,
+    "topic": "듣기 평가 문항 기법: 정보 전이·부분 받아쓰기",
+    "bbox": [
+      105.0,
+      88.5,
+      240.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-15",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 6번 (4점)",
+    "year": 2020,
+    "topic": "평가 개발 절차의 오류: 변별도와 공인 타당도",
+    "bbox": [
+      30.75,
+      93.75,
+      314.25,
+      690.0
+    ]
+  },
+  {
+    "id": "assessment-16",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 10번 (4점)",
+    "year": 2020,
+    "topic": "발표 평가 루브릭: 언어(적절성)·전달(자신감)",
+    "bbox": [
+      91.5,
+      88.5,
+      254.25,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-17",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 12번 (4점)",
+    "year": 2019,
+    "topic": "말하기 평가 명세 미준수: 목적·채점 방법",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-18",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 13번 (4점)",
+    "year": 2018,
+    "topic": "진단 평가(diagnostic test)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      630.75
+    ]
+  },
+  {
+    "id": "assessment-19",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 1번 (2점)",
+    "year": 2017,
+    "topic": "포트폴리오 평가(portfolios)",
+    "bbox": [
+      33.75,
+      93.75,
+      312.0,
+      690.0
+    ]
+  },
+  {
+    "id": "assessment-20",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 9번 (4점)",
+    "year": 2017,
+    "topic": "준거 관련 타당도: 예측 타당도",
+    "bbox": [
+      38.25,
+      93.75,
+      306.7499694824219,
+      690.0
+    ]
+  },
+  {
+    "id": "assessment-21",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 13번 (4점)",
+    "year": 2016,
+    "topic": "평가 원리: 신뢰도·진정성 vs 타당도·환류",
+    "bbox": [
+      58.5,
+      88.5,
+      288.0,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-22",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 3번 (2점)",
+    "year": 2015,
+    "topic": "문항 분석: 변별도와 오답지",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      482.25
+    ]
+  },
+  {
+    "id": "assessment-23",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 7번 (2점)",
+    "year": 2014,
+    "topic": "통합적 평가와 채점자 간 신뢰도",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      620.25
+    ]
+  },
+  {
+    "id": "assessment-24",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 25번 (2점)",
+    "year": 2013,
+    "topic": "어휘 선다형 문항 작성 지침",
+    "bbox": [
+      48.75,
+      88.5,
+      297.0,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-25",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 27번 (2.5점)",
+    "year": 2013,
+    "topic": "문항 난이도(IF)·변별도(ID) 계산",
+    "bbox": [
+      53.25,
+      88.5,
+      293.25,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-26",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 25,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 19번 (2점)",
+    "year": 2012,
+    "topic": "표준화 시험의 성격: 숙달도·규준 참조",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      604.5
+    ]
+  },
+  {
+    "id": "assessment-27",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 26,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 22번 (2점)",
+    "year": 2012,
+    "topic": "말하기 수행평가: 분석적 척도·준거 참조",
+    "bbox": [
+      54.75,
+      88.5,
+      291.75,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-28",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 27,
+    "extra_pages": [],
+    "title": "2012학년도 2차 2교시 3번 (35점)",
+    "year": 2012,
+    "topic": "말하기 수행평가 채점 기준 타당도와 문법 지도",
+    "bbox": [
+      47.25,
+      88.5,
+      299.2500305175781,
+      689.25
+    ]
+  },
+  {
+    "id": "assessment-29",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 28,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 21번 (2점)",
+    "year": 2011,
+    "topic": "문항 분석: 문항 난이도와 변별도",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      522.0
+    ]
+  },
+  {
+    "id": "assessment-30",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 29,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 21번 (2점)",
+    "year": 2010,
+    "topic": "클로즈 테스트와 C-test 비교",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      597.0
+    ]
+  },
+  {
+    "id": "assessment-31",
+    "category": "assessment",
+    "category_name": "영어평가",
+    "file": "중등 임용 기출문제 · 영어_영어평가_해설(1).pdf",
+    "page": 30,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 25번 (2점)",
+    "year": 2010,
+    "topic": "자기 평가 결과에 따른 보충 수업 활동",
+    "bbox": [
+      39.75,
+      93.75,
+      306.0,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-1",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 8번 (4점)",
+    "year": 2027,
+    "topic": "이중모음 상승(Canadian raising)과 운율 조건",
+    "bbox": [
+      66.0,
+      88.5,
+      280.5,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "phon-2",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 8번 (4점)",
+    "year": 2027,
+    "topic": "규칙 순서: flapping 과 schwa absorption",
+    "bbox": [
+      97.5,
+      88.5,
+      249.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-3",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 4번 (2점)",
+    "year": 2026,
+    "topic": "장자음(geminate)의 분포",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      534.75
+    ]
+  },
+  {
+    "id": "phon-4",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 6번 (4점)",
+    "year": 2026,
+    "topic": "yod-dropping과 anterior",
+    "bbox": [
+      45.75,
+      88.5,
+      300.75,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-5",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2025학년도 전공B 4번 (4점)",
+    "year": 2025,
+    "topic": "Name game: 첫 음절 강세 조건",
+    "bbox": [
+      36.75,
+      93.75,
+      309.0,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-6",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 6번 (4점)",
+    "year": 2024,
+    "topic": "강세 이동(stress-shift) 조건",
+    "bbox": [
+      60.75,
+      88.5,
+      285.75,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-7",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2024학년도 전공B 4번 (4점)",
+    "year": 2024,
+    "topic": "/ɹ/ 이화 탈락 조건",
+    "bbox": [
+      38.25,
+      93.75,
+      306.75,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-8",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 2번 (2점)",
+    "year": 2023,
+    "topic": "-en 동사화 접미사의 어간 말 제약",
+    "bbox": [
+      46.5,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-9",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 6번 (4점)",
+    "year": 2023,
+    "topic": "어두 자음군과 공명도 상승 원리",
+    "bbox": [
+      52.5,
+      88.5,
+      294.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-10",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 4번 (4점)",
+    "year": 2023,
+    "topic": "-al 명사화 접미사의 강세 조건",
+    "bbox": [
+      60.75,
+      88.5,
+      285.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-11",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 4번 (2점)",
+    "year": 2022,
+    "topic": "어두 자음군에서 /l/·/ɹ/ 대립 중화(coronal)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      507.0
+    ]
+  },
+  {
+    "id": "phon-12",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 6번 (4점)",
+    "year": 2022,
+    "topic": "무성 파열음 기식음화와 음보(foot)",
+    "bbox": [
+      35.25,
+      93.75,
+      310.5,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-13",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 4번 (4점)",
+    "year": 2022,
+    "topic": "어말 성절 자음의 조건과 동기관성",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-14",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 6번 (4점)",
+    "year": 2021,
+    "topic": "빠른 발화의 [ə] 탈락과 선호 음보",
+    "bbox": [
+      65.25,
+      88.5,
+      281.25,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "phon-15",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 4번 (4점)",
+    "year": 2021,
+    "topic": "/oʊ/의 단모음화: 같은 형태소 안의 /l/ 앞",
+    "bbox": [
+      65.25,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-16",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 4번 (2점)",
+    "year": 2020,
+    "topic": "파찰음(affricate)과 재음절화",
+    "bbox": [
+      36.0,
+      93.75,
+      309.75,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-17",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 7번 (4점)",
+    "year": 2020,
+    "topic": "구개음화와 철자 발음",
+    "bbox": [
+      82.5,
+      88.5,
+      264.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-18",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 3번 (4점)",
+    "year": 2020,
+    "topic": "이형태 il-/ir-, -al/-ar: 동화와 이화",
+    "bbox": [
+      51.75,
+      88.5,
+      294.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-19",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 4번 (2점)",
+    "year": 2019,
+    "topic": "연구개음 앞 비음 동화와 강세",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      578.25
+    ]
+  },
+  {
+    "id": "phon-20",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 5번 (2점)",
+    "year": 2019,
+    "topic": "긴장·이완 모음과 /æ/ 의 길이",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      594.0
+    ]
+  },
+  {
+    "id": "phon-21",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2019학년도 전공B 2번 (4점)",
+    "year": 2019,
+    "topic": "/l/ 변이음: 미국 영어와 AAVE",
+    "bbox": [
+      47.25,
+      88.5,
+      298.5,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-22",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 4번 (2점)",
+    "year": 2018,
+    "topic": "-st- 음절화와 강세(onset)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      654.75
+    ]
+  },
+  {
+    "id": "phon-23",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 5번 (2점)",
+    "year": 2018,
+    "topic": "어말 자음군 유성성 일치",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      551.25
+    ]
+  },
+  {
+    "id": "phon-24",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2018학년도 전공B 1번 (4점)",
+    "year": 2018,
+    "topic": "활음 삽입(/j/·/w/)의 조건",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      556.5
+    ]
+  },
+  {
+    "id": "phon-25",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 3번 (2점)",
+    "year": 2017,
+    "topic": "약화 음절의 [ɪ]: 연구개음 앞",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      544.5
+    ]
+  },
+  {
+    "id": "phon-26",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 25,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 4번 (2점)",
+    "year": 2017,
+    "topic": "3음절 이완(Trisyllabic laxing)과 접미사",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      421.5
+    ]
+  },
+  {
+    "id": "phon-27",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 26,
+    "extra_pages": [],
+    "title": "2017학년도 전공B 3번 (4점)",
+    "year": 2017,
+    "topic": "빠른 발화의 schwa 탈락 조건",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      669.0000610351562
+    ]
+  },
+  {
+    "id": "phon-28",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 27,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 5번 (2점)",
+    "year": 2016,
+    "topic": "/aʊ/ 뒤 종성 제약: [coronal]",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      423.0
+    ]
+  },
+  {
+    "id": "phon-29",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 28,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 6번 (2점)",
+    "year": 2016,
+    "topic": "접미사 -y 의 강세: stress-shifting vs neutral",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      449.2499694824219
+    ]
+  },
+  {
+    "id": "phon-30",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 29,
+    "extra_pages": [],
+    "title": "2016학년도 전공B 2번 (4점)",
+    "year": 2016,
+    "topic": "미국 영어 탄설음화(flapping)의 환경",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      434.25
+    ]
+  },
+  {
+    "id": "phon-31",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 30,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 7번 (2점)",
+    "year": 2015,
+    "topic": "/t/ 의 성문 폐쇄음 실현 조건",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      526.5
+    ]
+  },
+  {
+    "id": "phon-32",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 31,
+    "extra_pages": [],
+    "title": "2015학년도 전공B 서술형 3번 (5점)",
+    "year": 2015,
+    "topic": "미국 영어의 /j/ 탈락 조건",
+    "bbox": [
+      53.25,
+      88.5,
+      293.25,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-33",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 32,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 11번 (2점)",
+    "year": 2014,
+    "topic": "dark l 의 분포와 rhyme",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      480.0
+    ]
+  },
+  {
+    "id": "phon-34",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 33,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 서술형 5번 (4점)",
+    "year": 2014,
+    "topic": "명사화 접미사 -al 의 음운 조건",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      650.25
+    ]
+  },
+  {
+    "id": "phon-35",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 34,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 29번 (2점)",
+    "year": 2013,
+    "topic": "공명도 이론과 음절 수",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      575.25
+    ]
+  },
+  {
+    "id": "phon-36",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 35,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 30번 (2.5점)",
+    "year": 2013,
+    "topic": "중화(neutralization) 사례 판별",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      596.25
+    ]
+  },
+  {
+    "id": "phon-37",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 36,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 31번 (2점)",
+    "year": 2012,
+    "topic": "분포 유형: 상보적·대조적·자유 변이",
+    "bbox": [
+      33.0,
+      93.75,
+      312.0,
+      690.0
+    ]
+  },
+  {
+    "id": "phon-38",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 37,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 33번 (2점)",
+    "year": 2012,
+    "topic": "융합 동화(구개음화): 단어 안과 단어 사이",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.2500305175781,
+      572.25
+    ]
+  },
+  {
+    "id": "phon-39",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 38,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 36번 (2점)",
+    "year": 2012,
+    "topic": "억양 패턴과 의미 해석",
+    "bbox": [
+      43.5,
+      88.5,
+      303.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-40",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 39,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 33번 (2점)",
+    "year": 2011,
+    "topic": "음운 규칙의 유형과 예",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      489.0
+    ]
+  },
+  {
+    "id": "phon-41",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 40,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 35번 (2점)",
+    "year": 2011,
+    "topic": "말실수(speech errors)와 음운 자질",
+    "bbox": [
+      51.75,
+      88.5,
+      294.0,
+      689.25
+    ]
+  },
+  {
+    "id": "phon-42",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 41,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 30번 (2점)",
+    "year": 2010,
+    "topic": "부정 접두사 in- 의 위치 동화",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      557.25
+    ]
+  },
+  {
+    "id": "phon-43",
+    "category": "phon",
+    "category_name": "음성음운론",
+    "file": "중등 임용 기출문제 · 영어_음성음운론_해설(1).pdf",
+    "page": 42,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 33번 (2.5점)",
+    "year": 2010,
+    "topic": "강세 이동 접미사와 음절 무게",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      673.5
+    ]
+  },
+  {
+    "id": "syntax-1",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 5번 (4점)",
+    "year": 2027,
+    "topic": "전치사 동사와 구동사 판별",
+    "bbox": [
+      88.5,
+      88.5,
+      258.0,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-2",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 3번 (4점)",
+    "year": 2027,
+    "topic": "명사 보문절과 관계절, one 대치",
+    "bbox": [
+      99.0,
+      88.5,
+      246.75,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "syntax-3",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2026학년도 전공B 1번 (2점)",
+    "year": 2026,
+    "topic": "굴절 접미사와 파생 접미사의 구별",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      604.5
+    ]
+  },
+  {
+    "id": "syntax-4",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2026학년도 전공B 9번 (4점)",
+    "year": 2026,
+    "topic": "관계절의 that-trace effect",
+    "bbox": [
+      49.5,
+      88.5,
+      297.0,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-5",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 6번 (4점)",
+    "year": 2025,
+    "topic": "비교급 -er 의 음운 조건",
+    "bbox": [
+      35.25,
+      93.75,
+      309.75,
+      690.0
+    ]
+  },
+  {
+    "id": "syntax-6",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 7번 (4점)",
+    "year": 2025,
+    "topic": "일반 주어 vs 인상 주어 진단",
+    "bbox": [
+      62.25,
+      88.5,
+      284.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-7",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2025학년도 전공B 5번 (4점)",
+    "year": 2025,
+    "topic": "theta-criterion 위반 설명",
+    "bbox": [
+      51.0,
+      88.5,
+      295.5,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-8",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 4번 (2점)",
+    "year": 2024,
+    "topic": "이형태(allomorph)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      504.75
+    ]
+  },
+  {
+    "id": "syntax-9",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2024학년도 전공A 7번 (4점)",
+    "year": 2024,
+    "topic": "격 없는 NP와 인상(raising)",
+    "bbox": [
+      61.5,
+      88.5,
+      284.25,
+      689.2500610351562
+    ]
+  },
+  {
+    "id": "syntax-10",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2023학년도 전공A 7번 (4점)",
+    "year": 2023,
+    "topic": "가지 교차 금지 제약(NCB)",
+    "bbox": [
+      65.25,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-11",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 2번 (2점)",
+    "year": 2023,
+    "topic": "분포 기준 품사: there 와 fast",
+    "bbox": [
+      48.0,
+      88.5,
+      298.5,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-12",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2023학년도 전공B 5번 (4점)",
+    "year": 2023,
+    "topic": "구 등위접속과 절 등위접속의 진리조건",
+    "bbox": [
+      46.5,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-13",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2022학년도 전공A 7번 (4점)",
+    "year": 2022,
+    "topic": "보충어·부가어 구분: 등위접속과 one 대치",
+    "bbox": [
+      37.5,
+      93.75,
+      308.25,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "syntax-14",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 2번 (2점)",
+    "year": 2022,
+    "topic": "VP 생략과 핵 이동의 적용 순서",
+    "bbox": [
+      47.25,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-15",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 5번 (4점)",
+    "year": 2022,
+    "topic": "하위인접 조건과 한계 교점(Subjacency)",
+    "bbox": [
+      56.25,
+      88.5,
+      290.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-16",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 2번 (2점)",
+    "year": 2021,
+    "topic": "단어 형성 순서: unboxing",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      615.0
+    ]
+  },
+  {
+    "id": "syntax-17",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 3번 (2점)",
+    "year": 2021,
+    "topic": "후치사 구조와 불변화사: complement 위치",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      621.0
+    ]
+  },
+  {
+    "id": "syntax-18",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2021학년도 전공A 7번 (4점)",
+    "year": 2021,
+    "topic": "장소 도치와 동사 유형",
+    "bbox": [
+      32.25,
+      93.75,
+      312.75,
+      690.0
+    ]
+  },
+  {
+    "id": "syntax-19",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2021학년도 전공B 5번 (4점)",
+    "year": 2021,
+    "topic": "등위 접속 제약과 wh-분열문 초점 위치",
+    "bbox": [
+      66.0,
+      88.5,
+      279.75,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-20",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2020학년도 전공A 6번 (4점)",
+    "year": 2020,
+    "topic": "NPI 허가와 c-command, 중의적 부사구",
+    "bbox": [
+      48.75,
+      88.5,
+      297.75,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-21",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 1번 (2점)",
+    "year": 2020,
+    "topic": "VP 내부 주어 가설과 양화사 유동",
+    "bbox": [
+      31.5,
+      93.75,
+      314.25,
+      690.0000610351562
+    ]
+  },
+  {
+    "id": "syntax-22",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 21,
+    "extra_pages": [],
+    "title": "2020학년도 전공B 8번 (4점)",
+    "year": 2020,
+    "topic": "be + 과거분사: 동사적 수동 vs 형용사",
+    "bbox": [
+      54.75,
+      88.5,
+      291.0,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-23",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 22,
+    "extra_pages": [],
+    "title": "2019학년도 전공A 9번 (4점)",
+    "year": 2019,
+    "topic": "외치된 CP 의 부가 위치",
+    "bbox": [
+      51.75,
+      88.5,
+      294.75,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-24",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 23,
+    "extra_pages": [],
+    "title": "2019학년도 전공B 1번 (4점)",
+    "year": 2019,
+    "topic": "한정 용법 전용 형용사",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      666.75
+    ]
+  },
+  {
+    "id": "syntax-25",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 24,
+    "extra_pages": [],
+    "title": "2019학년도 전공B 6번 (5점)",
+    "year": 2019,
+    "topic": "PRO 의 유형과 통제 구문",
+    "bbox": [
+      61.5,
+      88.5,
+      285.0,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "syntax-26",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 25,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 12번 (4점)",
+    "year": 2018,
+    "topic": "등위 접속: TP 와 CP",
+    "bbox": [
+      57.75,
+      88.5,
+      288.0,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-27",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 26,
+    "extra_pages": [],
+    "title": "2018학년도 전공B 4번 (4점)",
+    "year": 2018,
+    "topic": "시간 부사절의 will 불가",
+    "bbox": [
+      49.5,
+      88.5,
+      296.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-28",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 27,
+    "extra_pages": [],
+    "title": "2018학년도 전공B 6번 (5점)",
+    "year": 2018,
+    "topic": "인상 구문·이동 제약·재귀사 결속",
+    "bbox": [
+      61.5,
+      88.5,
+      285.0,
+      689.2499389648438
+    ]
+  },
+  {
+    "id": "syntax-29",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 28,
+    "extra_pages": [],
+    "title": "2017학년도 전공A 12번 (4점)",
+    "year": 2017,
+    "topic": "비대격 동사와 there 도치 검사",
+    "bbox": [
+      53.25,
+      88.5,
+      293.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-30",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 29,
+    "extra_pages": [],
+    "title": "2017학년도 전공B 6번 (5점)",
+    "year": 2017,
+    "topic": "이중목적어 구문과 c-command 결속",
+    "bbox": [
+      64.5,
+      88.5,
+      281.25,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-31",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 30,
+    "extra_pages": [],
+    "title": "2016학년도 전공B 6번 (5점)",
+    "year": 2016,
+    "topic": "명사 뒤 PP: 보충어 vs 부가어",
+    "bbox": [
+      32.25,
+      93.75,
+      313.5,
+      690.0
+    ]
+  },
+  {
+    "id": "syntax-32",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 31,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 기입형 10번 (2점)",
+    "year": 2015,
+    "topic": "재귀대명사의 결속 영역: clause",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      666.7499389648438
+    ]
+  },
+  {
+    "id": "syntax-33",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 32,
+    "extra_pages": [],
+    "title": "2015학년도 전공B 서술형 4번 (5점)",
+    "year": 2015,
+    "topic": "부사 유형: usually와 carefully",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      674.25
+    ]
+  },
+  {
+    "id": "syntax-34",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 33,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 12번 (2점)",
+    "year": 2014,
+    "topic": "to부정사 후치수식과 핵어 명사의 기능",
+    "bbox": [
+      33.75,
+      93.75,
+      311.2500305175781,
+      690.0
+    ]
+  },
+  {
+    "id": "syntax-35",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 34,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 서술형 4번 (4점)",
+    "year": 2014,
+    "topic": "구성소 판별: 이동과 대치",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      434.25
+    ]
+  },
+  {
+    "id": "syntax-36",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 35,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 31번 (1.5점)",
+    "year": 2013,
+    "topic": "파생 접사와 굴절 접사",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      573.0
+    ]
+  },
+  {
+    "id": "syntax-37",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 36,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 32번 (2점)",
+    "year": 2013,
+    "topic": "강조의 so 와 첨가의 so",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      556.5
+    ]
+  },
+  {
+    "id": "syntax-38",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 37,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 34번 (2점)",
+    "year": 2013,
+    "topic": "부정사 보문 구조(V to-V / V NP to-V / V for NP to-V)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      665.2500610351562
+    ]
+  },
+  {
+    "id": "syntax-39",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 38,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 35번 (2점)",
+    "year": 2013,
+    "topic": "결속 제약(c-command)과 국부성 제약",
+    "bbox": [
+      64.5,
+      88.5,
+      282.0,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-40",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 39,
+    "extra_pages": [],
+    "title": "2013학년도 2차 2교시 3번 (25점)",
+    "year": 2013,
+    "topic": "제한적·비제한적 수식어(restrictive vs. nonrestrictive)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      379.5
+    ]
+  },
+  {
+    "id": "syntax-41",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 40,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 21번 (2.5점)",
+    "year": 2012,
+    "topic": "인상(raising) 구문과 의미역 부여",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2500305175781,
+      483.75
+    ]
+  },
+  {
+    "id": "syntax-42",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 41,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 30번 (1.5점)",
+    "year": 2012,
+    "topic": "이접어: 문체 이접어 vs 내용 이접어",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      621.0
+    ]
+  },
+  {
+    "id": "syntax-43",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 42,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 32번 (2점)",
+    "year": 2012,
+    "topic": "명사구의 적격성: 수식어 순서·관계절",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.2500305175781,
+      540.0
+    ]
+  },
+  {
+    "id": "syntax-44",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 43,
+    "extra_pages": [],
+    "title": "2012학년도 2차 1교시 1번 (30점)",
+    "year": 2012,
+    "topic": "tough 구문·인상 구문·장소 도치·허사 there",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      411.0
+    ]
+  },
+  {
+    "id": "syntax-45",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 44,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 26번 (2점)",
+    "year": 2011,
+    "topic": "단어 형성 과정 짝짓기",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      520.5
+    ]
+  },
+  {
+    "id": "syntax-46",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 45,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 30번 (2점)",
+    "year": 2011,
+    "topic": "구조적 중의성 판별",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      540.0
+    ]
+  },
+  {
+    "id": "syntax-47",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 46,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 31번 (1.5점)",
+    "year": 2011,
+    "topic": "형용사적 수동(능동형이 없는 be + p.p.)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      393.0
+    ]
+  },
+  {
+    "id": "syntax-48",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 47,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 34번 (2.5점)",
+    "year": 2011,
+    "topic": "전치사 동사와 구동사 구별",
+    "bbox": [
+      56.25,
+      88.5,
+      289.5,
+      689.25
+    ]
+  },
+  {
+    "id": "syntax-49",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 48,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 28번 (1.5점)",
+    "year": 2010,
+    "topic": "전치사 동사의 수동화(NP2 주어화)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      531.0
+    ]
+  },
+  {
+    "id": "syntax-50",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 49,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 31번 (2.5점)",
+    "year": 2010,
+    "topic": "Case Filter: 격 없는 NP",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      569.25
+    ]
+  },
+  {
+    "id": "syntax-51",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 50,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 32번 (2점)",
+    "year": 2010,
+    "topic": "tough 구문을 허용하는 명사",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      462.0
+    ]
+  },
+  {
+    "id": "syntax-52",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 51,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 36번 (1.5점)",
+    "year": 2010,
+    "topic": "X-bar 구조: 보충어 PP 와 부가어 PP",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      588.0
+    ]
+  },
+  {
+    "id": "syntax-53",
+    "category": "syntax",
+    "category_name": "통사형태론",
+    "file": "중등 임용 기출문제 · 영어_통사형태론_해설(1).pdf",
+    "page": 52,
+    "extra_pages": [
+      53
+    ],
+    "title": "2010학년도 2차 2교시 3번 (35점)",
+    "year": 2010,
+    "topic": "비대격·비능격 동사와 교정적 피드백",
+    "bbox": [
+      28.5,
+      81.0,
+      318.75,
+      267.75
+    ]
+  },
+  {
+    "id": "sem-1",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 0,
+    "extra_pages": [],
+    "title": "2027학년도 전공A 2번 (2점)",
+    "year": 2027,
+    "topic": "분석문·모순문·종합문",
+    "bbox": [
+      41.25,
+      92.25,
+      304.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-2",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 1,
+    "extra_pages": [],
+    "title": "2027학년도 전공B 2번 (2점)",
+    "year": 2027,
+    "topic": "전제의 유형: factive·lexical",
+    "bbox": [
+      65.25,
+      88.5,
+      280.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-3",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 2,
+    "extra_pages": [],
+    "title": "2026학년도 전공A 9번 (4점)",
+    "year": 2026,
+    "topic": "어휘상과 반복(iteration) 의미",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      672.75
+    ]
+  },
+  {
+    "id": "sem-4",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 3,
+    "extra_pages": [],
+    "title": "2026학년도 전공B 4번 (4점)",
+    "year": 2026,
+    "topic": "수동태의 담화 기능: 구정보-신정보·문미 비중",
+    "bbox": [
+      59.25,
+      88.5,
+      286.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-5",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 4,
+    "extra_pages": [],
+    "title": "2025학년도 전공A 2번 (2점)",
+    "year": 2025,
+    "topic": "대화 함축(conversational implicature)",
+    "bbox": [
+      47.25,
+      88.5,
+      299.25,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-6",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 5,
+    "extra_pages": [],
+    "title": "2025학년도 전공B 1번 (2점)",
+    "year": 2025,
+    "topic": "일방 함의와 상호 함의",
+    "bbox": [
+      33.0,
+      93.75,
+      312.0,
+      690.0
+    ]
+  },
+  {
+    "id": "sem-7",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 6,
+    "extra_pages": [],
+    "title": "2024학년도 전공B 1번 (2점)",
+    "year": 2024,
+    "topic": "화행: 발화수반(illocutionary)",
+    "bbox": [
+      28.5,
+      93.74996948242188,
+      317.25,
+      540.0
+    ]
+  },
+  {
+    "id": "sem-8",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 7,
+    "extra_pages": [],
+    "title": "2024학년도 전공B 5번 (4점)",
+    "year": 2024,
+    "topic": "부정의 작용역: must not / need not",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      657.75
+    ]
+  },
+  {
+    "id": "sem-9",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 8,
+    "extra_pages": [],
+    "title": "2022학년도 전공B 6번 (4점)",
+    "year": 2022,
+    "topic": "어휘적 결속 장치: 반복과 부분-전체",
+    "bbox": [
+      52.5,
+      88.5,
+      294.0,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-10",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 9,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 8번 (2점)",
+    "year": 2018,
+    "topic": "완곡어(euphemism)",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      577.5
+    ]
+  },
+  {
+    "id": "sem-11",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 10,
+    "extra_pages": [],
+    "title": "2018학년도 전공A 9번 (4점)",
+    "year": 2018,
+    "topic": "양화사 작용역 중의성(refuse·every)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      504.0
+    ]
+  },
+  {
+    "id": "sem-12",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 11,
+    "extra_pages": [],
+    "title": "2017학년도 전공B 5번 (4점)",
+    "year": 2017,
+    "topic": "정관사의 연상적 용법(associative use)",
+    "bbox": [
+      33.0,
+      93.75,
+      312.0,
+      690.0
+    ]
+  },
+  {
+    "id": "sem-13",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 12,
+    "extra_pages": [],
+    "title": "2016학년도 전공A 10번 (4점)",
+    "year": 2016,
+    "topic": "종결성(telicity)과 in/for 부사구 중의성",
+    "bbox": [
+      80.25,
+      88.5,
+      265.5,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-14",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 13,
+    "extra_pages": [],
+    "title": "2015학년도 전공A 서술형 4번 (5점)",
+    "year": 2015,
+    "topic": "중의성: 동음이의와 구조",
+    "bbox": [
+      28.5,
+      93.75003051757812,
+      317.25,
+      497.25
+    ]
+  },
+  {
+    "id": "sem-15",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 14,
+    "extra_pages": [],
+    "title": "2014학년도 전공A 기입형 13번 (2점)",
+    "year": 2014,
+    "topic": "의미역: Instrument 와 Theme",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      542.25
+    ]
+  },
+  {
+    "id": "sem-16",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 15,
+    "extra_pages": [],
+    "title": "2013학년도 1차 (객관식) 33번 (2점)",
+    "year": 2013,
+    "topic": "양의 격률과 척도 함축",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      603.7499389648438
+    ]
+  },
+  {
+    "id": "sem-17",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 16,
+    "extra_pages": [],
+    "title": "2012학년도 1차 (객관식) 34번 (2점)",
+    "year": 2012,
+    "topic": "간접 화행: 일차적 발화수반력",
+    "bbox": [
+      51.75,
+      88.5,
+      294.75,
+      689.25
+    ]
+  },
+  {
+    "id": "sem-18",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 17,
+    "extra_pages": [],
+    "title": "2011학년도 1차 (객관식) 32번 (2점)",
+    "year": 2011,
+    "topic": "관계 반의어와 역행 반의어",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      481.5
+    ]
+  },
+  {
+    "id": "sem-19",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 18,
+    "extra_pages": [],
+    "title": "2011학년도 2차 2교시 4번 (30점)",
+    "year": 2011,
+    "topic": "상황 유형(for/in two weeks)과 코퍼스 사전",
+    "bbox": [
+      28.5,
+      75.75,
+      318.75,
+      455.2499694824219
+    ]
+  },
+  {
+    "id": "sem-20",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 19,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 34번 (2점)",
+    "year": 2010,
+    "topic": "deictic shifting(직시 전환)",
+    "bbox": [
+      28.5,
+      93.75,
+      317.2499694824219,
+      615.75
+    ]
+  },
+  {
+    "id": "sem-21",
+    "category": "sem",
+    "category_name": "의미화용론",
+    "file": "중등 임용 기출문제 · 영어_의미화용론_해설(1).pdf",
+    "page": 20,
+    "extra_pages": [],
+    "title": "2010학년도 1차 (객관식) 35번 (2점)",
+    "year": 2010,
+    "topic": "함의(entailment) 판별",
+    "bbox": [
+      28.5,
+      93.75,
+      317.25,
+      543.75
+    ]
+  }
+]

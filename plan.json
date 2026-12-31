@@ -1,0 +1,1172 @@
+{
+  "chapters": {
+    "P2": {
+      "book": "PLLT",
+      "num": 2,
+      "title": "First Language Acquisition",
+      "pages": "21–49",
+      "concepts": "behaviorism · nativism · functional approaches · input · practice · discourse",
+      "direct": [],
+      "related": [
+        "sla-1",
+        "sla-4",
+        "sla-9",
+        "sla-24",
+        "sla-29"
+      ]
+    },
+    "P4": {
+      "book": "PLLT",
+      "num": 4,
+      "title": "Human Learning",
+      "pages": "78–108",
+      "concepts": "behavioral/cognitive learning · Vygotsky · transfer · interference · overgeneralization",
+      "direct": [
+        "sla-14",
+        "sla-17",
+        "sla-22",
+        "sla-25",
+        "sla-28",
+        "sla-29"
+      ],
+      "related": [
+        "sla-24",
+        "sla-26",
+        "methods-49"
+      ]
+    },
+    "P5": {
+      "book": "PLLT",
+      "num": 5,
+      "title": "Individual Differences",
+      "pages": "109–139",
+      "concepts": "learning styles · autonomy · self-regulation · cognitive/social/compensatory strategies",
+      "direct": [
+        "sla-6",
+        "sla-12",
+        "sla-15",
+        "sla-31",
+        "methods-7",
+        "methods-25"
+      ],
+      "related": [
+        "assessment-31",
+        "methods-17",
+        "methods-30"
+      ]
+    },
+    "P8": {
+      "book": "PLLT",
+      "num": 8,
+      "title": "Communicative Competence",
+      "pages": "205–240",
+      "concepts": "communicative competence · speech acts · pragmatics · discourse · CLT/TBLT",
+      "direct": [
+        "sla-5",
+        "sla-10",
+        "sla-15",
+        "sla-19",
+        "sla-23",
+        "methods-19",
+        "methods-27",
+        "curriculum-17",
+        "curriculum-18",
+        "curriculum-23",
+        "curriculum-24"
+      ],
+      "related": [
+        "sla-11",
+        "sla-18",
+        "sla-21",
+        "sem-5",
+        "sem-7",
+        "sem-9",
+        "sem-16",
+        "sem-17",
+        "sem-20"
+      ]
+    },
+    "P9": {
+      "book": "PLLT",
+      "num": 9,
+      "title": "Interlanguage",
+      "pages": "242–278",
+      "concepts": "learner language · developmental stages · error analysis · transfer · focus on form · corrective feedback",
+      "direct": [
+        "sla-1",
+        "sla-2",
+        "sla-3",
+        "sla-4",
+        "sla-7",
+        "sla-9",
+        "sla-13",
+        "sla-14",
+        "sla-16",
+        "sla-20",
+        "sla-22",
+        "sla-27",
+        "sla-28",
+        "sla-29",
+        "sla-30",
+        "methods-4",
+        "methods-36",
+        "methods-49",
+        "syntax-53"
+      ],
+      "related": [
+        "sla-5",
+        "sla-15",
+        "sla-21"
+      ]
+    },
+    "P10": {
+      "book": "PLLT",
+      "num": 10,
+      "title": "Sorting through Perspectives on SLA",
+      "pages": "279–305",
+      "concepts": "input hypothesis · UG · emergentism · noticing · ZPD · interaction · skill acquisition",
+      "direct": [
+        "sla-3",
+        "sla-4",
+        "sla-8",
+        "sla-11",
+        "sla-16",
+        "sla-17",
+        "sla-18",
+        "sla-21",
+        "sla-24",
+        "sla-25",
+        "sla-26",
+        "sla-27",
+        "sla-29",
+        "sla-30",
+        "methods-47",
+        "syntax-53"
+      ],
+      "related": [
+        "sla-1",
+        "sla-7",
+        "sla-9",
+        "sla-13",
+        "sla-20",
+        "sla-23"
+      ]
+    },
+    "T2": {
+      "book": "TBP",
+      "num": 2,
+      "title": "A Century of Language Teaching",
+      "pages": "14–38",
+      "concepts": "GTM · Direct Method · ALM · designer methods · notional-functional syllabus · CLT",
+      "direct": [
+        "curriculum-17",
+        "curriculum-18",
+        "curriculum-23"
+      ],
+      "related": [
+        "sla-24",
+        "sla-28",
+        "sla-29",
+        "curriculum-20",
+        "curriculum-24",
+        "methods-23",
+        "methods-46"
+      ]
+    },
+    "T3": {
+      "book": "TBP",
+      "num": 3,
+      "title": "Contextualizing Communicative Approaches",
+      "pages": "39–65",
+      "concepts": "learner-centered · TBLT · project-based · SBI · CBI · immersion · corpus-based teaching",
+      "direct": [
+        "curriculum-10",
+        "curriculum-24",
+        "methods-10",
+        "methods-25",
+        "methods-31",
+        "methods-41",
+        "sla-6",
+        "sla-31"
+      ],
+      "related": [
+        "curriculum-2",
+        "curriculum-17",
+        "curriculum-20",
+        "methods-14",
+        "methods-33",
+        "methods-47"
+      ]
+    },
+    "T4": {
+      "book": "TBP",
+      "num": 4,
+      "title": "Teaching by Principles",
+      "pages": "66–87",
+      "concepts": "automaticity · transfer · reward · self-regulation · identity · interaction · agency",
+      "direct": [
+        "sla-11",
+        "sla-14",
+        "sla-17",
+        "sla-18",
+        "sla-21",
+        "sla-25",
+        "sla-28",
+        "sla-30",
+        "methods-17",
+        "methods-25",
+        "methods-47"
+      ],
+      "related": [
+        "sla-6",
+        "sla-12",
+        "sla-26",
+        "methods-1",
+        "methods-2",
+        "methods-39",
+        "assessment-31"
+      ]
+    },
+    "T6": {
+      "book": "TBP",
+      "num": 6,
+      "title": "Teaching Across Age Levels",
+      "pages": "108–129",
+      "concepts": "children/adolescents/adults · cognitive development · attention · affect · meaningful language",
+      "direct": [],
+      "related": [
+        "sla-12",
+        "sla-26",
+        "methods-1",
+        "methods-39",
+        "curriculum-8",
+        "curriculum-16"
+      ]
+    },
+    "T7": {
+      "book": "TBP",
+      "num": 7,
+      "title": "Teaching Across Proficiency Levels",
+      "pages": "130–154",
+      "concepts": "proficiency scales · beginner/intermediate/advanced · level-appropriate tasks",
+      "direct": [
+        "curriculum-16"
+      ],
+      "related": [
+        "curriculum-4",
+        "curriculum-7",
+        "curriculum-13",
+        "curriculum-17",
+        "methods-6",
+        "methods-8",
+        "methods-11",
+        "assessment-18",
+        "assessment-26"
+      ]
+    },
+    "T20": {
+      "book": "TBP",
+      "num": 20,
+      "title": "Language Assessment: Principles and Issues",
+      "pages": "488–511",
+      "concepts": "practicality · reliability · validity · authenticity · washback · test types · alternatives",
+      "direct": [
+        "assessment-2",
+        "assessment-4",
+        "assessment-5",
+        "assessment-6",
+        "assessment-7",
+        "assessment-8",
+        "assessment-10",
+        "assessment-11",
+        "assessment-13",
+        "assessment-17",
+        "assessment-18",
+        "assessment-19",
+        "assessment-20",
+        "assessment-21",
+        "assessment-23",
+        "assessment-26",
+        "assessment-27",
+        "assessment-28",
+        "assessment-30"
+      ],
+      "related": [
+        "assessment-1",
+        "assessment-3",
+        "assessment-9",
+        "assessment-12",
+        "assessment-14",
+        "assessment-15",
+        "assessment-16",
+        "assessment-22",
+        "assessment-24",
+        "assessment-25",
+        "assessment-29",
+        "assessment-31"
+      ]
+    },
+    "A1": {
+      "book": "ACP",
+      "num": 1,
+      "title": "Articulation and Acoustics",
+      "pages": "2–26",
+      "concepts": "speech production · place/manner · consonant/vowel articulation · suprasegmentals",
+      "direct": [
+        "phon-4",
+        "phon-7",
+        "phon-9",
+        "phon-11",
+        "phon-12",
+        "phon-13",
+        "phon-16",
+        "phon-17",
+        "phon-19",
+        "phon-20",
+        "phon-21",
+        "phon-23",
+        "phon-24",
+        "phon-28",
+        "phon-30",
+        "phon-31",
+        "phon-32",
+        "phon-33",
+        "phon-35",
+        "phon-38",
+        "phon-39",
+        "phon-41",
+        "phon-42"
+      ],
+      "related": [
+        "phon-1",
+        "phon-3",
+        "phon-6"
+      ]
+    },
+    "A2": {
+      "book": "ACP",
+      "num": 2,
+      "title": "Phonology and Phonetic Transcription",
+      "pages": "35–51",
+      "concepts": "IPA · phoneme/allophone · contrastive/complementary distribution · phonology",
+      "direct": [
+        "phon-3",
+        "phon-11",
+        "phon-21",
+        "phon-30",
+        "phon-31",
+        "phon-33",
+        "phon-36",
+        "phon-37",
+        "phon-40",
+        "phon-41"
+      ],
+      "related": [
+        "phon-2",
+        "phon-4",
+        "phon-12",
+        "phon-17",
+        "phon-18",
+        "phon-19",
+        "phon-23",
+        "phon-38",
+        "phon-42"
+      ]
+    },
+    "A3": {
+      "book": "ACP",
+      "num": 3,
+      "title": "The Consonants of English",
+      "pages": "60–81",
+      "concepts": "stops · aspiration · fricatives · nasals · approximants · overlapping gestures · allophones · diacritics",
+      "direct": [
+        "phon-2",
+        "phon-4",
+        "phon-7",
+        "phon-11",
+        "phon-12",
+        "phon-13",
+        "phon-16",
+        "phon-17",
+        "phon-19",
+        "phon-21",
+        "phon-23",
+        "phon-30",
+        "phon-31",
+        "phon-32",
+        "phon-33",
+        "phon-38",
+        "phon-42"
+      ],
+      "related": [
+        "phon-3",
+        "phon-9",
+        "phon-36",
+        "phon-37"
+      ]
+    },
+    "A4": {
+      "book": "ACP",
+      "num": 4,
+      "title": "English Vowels",
+      "pages": "89–110",
+      "concepts": "vowel quality · diphthongs · rhotic vowels · unstressed syllables · tense/lax · allophones",
+      "direct": [
+        "phon-1",
+        "phon-15",
+        "phon-20",
+        "phon-24",
+        "phon-25",
+        "phon-26",
+        "phon-27"
+      ],
+      "related": [
+        "phon-2",
+        "phon-14",
+        "phon-28",
+        "phon-32"
+      ]
+    },
+    "A5": {
+      "book": "ACP",
+      "num": 5,
+      "title": "English Words and Sentences",
+      "pages": "115–138",
+      "concepts": "connected speech · stress · sentence rhythm · intonation",
+      "direct": [
+        "phon-2",
+        "phon-5",
+        "phon-6",
+        "phon-10",
+        "phon-12",
+        "phon-14",
+        "phon-19",
+        "phon-22",
+        "phon-27",
+        "phon-29",
+        "phon-30",
+        "phon-38",
+        "phon-39",
+        "phon-43"
+      ],
+      "related": [
+        "phon-1",
+        "phon-13",
+        "phon-25",
+        "phon-26",
+        "phon-33",
+        "phon-35"
+      ]
+    },
+    "C2": {
+      "book": "CLA",
+      "num": 2,
+      "title": "Phonetics: the sounds of language",
+      "pages": "14–52",
+      "concepts": "transcription · sound classes · articulation · vowels · suprasegmentals",
+      "direct": [
+        "phon-1",
+        "phon-4",
+        "phon-7",
+        "phon-11",
+        "phon-12",
+        "phon-13",
+        "phon-15",
+        "phon-16",
+        "phon-17",
+        "phon-19",
+        "phon-20",
+        "phon-21",
+        "phon-23",
+        "phon-24",
+        "phon-30",
+        "phon-31",
+        "phon-32",
+        "phon-33",
+        "phon-38",
+        "phon-39",
+        "phon-41",
+        "phon-42"
+      ],
+      "related": [
+        "phon-3",
+        "phon-9",
+        "phon-25",
+        "phon-35",
+        "phon-36",
+        "phon-37"
+      ]
+    },
+    "C3": {
+      "book": "CLA",
+      "num": 3,
+      "title": "Phonology: contrasts and patterns",
+      "pages": "57–88",
+      "concepts": "segments · syllables · features · derivations and rules",
+      "direct": [
+        "phon-1",
+        "phon-2",
+        "phon-3",
+        "phon-4",
+        "phon-5",
+        "phon-6",
+        "phon-7",
+        "phon-8",
+        "phon-9",
+        "phon-10",
+        "phon-11",
+        "phon-12",
+        "phon-13",
+        "phon-14",
+        "phon-15",
+        "phon-16",
+        "phon-17",
+        "phon-18",
+        "phon-19",
+        "phon-20",
+        "phon-21",
+        "phon-22",
+        "phon-23",
+        "phon-24",
+        "phon-25",
+        "phon-26",
+        "phon-27",
+        "phon-28",
+        "phon-29",
+        "phon-30",
+        "phon-31",
+        "phon-32",
+        "phon-33",
+        "phon-34",
+        "phon-35",
+        "phon-36",
+        "phon-37",
+        "phon-38",
+        "phon-40",
+        "phon-41",
+        "phon-42",
+        "phon-43"
+      ],
+      "related": [
+        "phon-39",
+        "syntax-5",
+        "syntax-8"
+      ]
+    },
+    "C4": {
+      "book": "CLA",
+      "num": 4,
+      "title": "Morphology: the analysis of word structure",
+      "pages": "100–128",
+      "concepts": "morphemes · derivation · compounding · inflection · morphophonemics",
+      "direct": [
+        "syntax-3",
+        "syntax-5",
+        "syntax-8",
+        "syntax-16",
+        "syntax-36",
+        "syntax-45",
+        "phon-8",
+        "phon-10",
+        "phon-18",
+        "phon-26",
+        "phon-29",
+        "phon-34",
+        "phon-42",
+        "phon-43"
+      ],
+      "related": [
+        "phon-1",
+        "phon-25",
+        "sla-22"
+      ]
+    },
+    "C5": {
+      "book": "CLA",
+      "num": 5,
+      "title": "Syntax: the analysis of sentence structure",
+      "pages": "139–174",
+      "concepts": "categories · structure · complement options · Move · UG · additional structures",
+      "direct": [
+        "syntax-1",
+        "syntax-2",
+        "syntax-4",
+        "syntax-6",
+        "syntax-7",
+        "syntax-9",
+        "syntax-10",
+        "syntax-11",
+        "syntax-12",
+        "syntax-13",
+        "syntax-14",
+        "syntax-15",
+        "syntax-17",
+        "syntax-18",
+        "syntax-19",
+        "syntax-20",
+        "syntax-21",
+        "syntax-22",
+        "syntax-23",
+        "syntax-24",
+        "syntax-25",
+        "syntax-26",
+        "syntax-27",
+        "syntax-28",
+        "syntax-29",
+        "syntax-30",
+        "syntax-31",
+        "syntax-32",
+        "syntax-33",
+        "syntax-34",
+        "syntax-35",
+        "syntax-37",
+        "syntax-38",
+        "syntax-39",
+        "syntax-40",
+        "syntax-41",
+        "syntax-42",
+        "syntax-43",
+        "syntax-44",
+        "syntax-46",
+        "syntax-47",
+        "syntax-48",
+        "syntax-49",
+        "syntax-50",
+        "syntax-51",
+        "syntax-52",
+        "syntax-53"
+      ],
+      "related": [
+        "sem-4",
+        "sem-8",
+        "sem-11",
+        "sem-14",
+        "sem-15",
+        "sla-1",
+        "sla-9"
+      ]
+    },
+    "C6": {
+      "book": "CLA",
+      "num": 6,
+      "title": "Semantics: the study of meaning",
+      "pages": "183–210",
+      "concepts": "logic · lexical meaning · VP meaning · context · structural interpretation",
+      "direct": [
+        "sem-1",
+        "sem-2",
+        "sem-3",
+        "sem-4",
+        "sem-5",
+        "sem-6",
+        "sem-7",
+        "sem-8",
+        "sem-9",
+        "sem-10",
+        "sem-11",
+        "sem-12",
+        "sem-13",
+        "sem-14",
+        "sem-15",
+        "sem-16",
+        "sem-17",
+        "sem-18",
+        "sem-19",
+        "sem-20",
+        "sem-21",
+        "syntax-12",
+        "syntax-46"
+      ],
+      "related": [
+        "syntax-7",
+        "syntax-20",
+        "syntax-30",
+        "syntax-41",
+        "sla-10",
+        "sla-19"
+      ]
+    }
+  },
+  "schedule": [
+    {
+      "date": "2027-01-04",
+      "chapter": "P2",
+      "label": "Ch 2",
+      "scope": "21–49",
+      "focus": null
+    },
+    {
+      "date": "2027-01-05",
+      "chapter": "A1",
+      "label": "Ch 1 · 전반",
+      "scope": "2–15",
+      "focus": [
+        "phon-4",
+        "phon-7",
+        "phon-9",
+        "phon-11",
+        "phon-13",
+        "phon-19",
+        "phon-23",
+        "phon-28",
+        "phon-31",
+        "phon-32",
+        "phon-38",
+        "phon-41",
+        "phon-42"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "chapter": "P4",
+      "label": "Ch 4",
+      "scope": "78–108",
+      "focus": null
+    },
+    {
+      "date": "2027-01-07",
+      "chapter": "A1",
+      "label": "Ch 1 · 후반",
+      "scope": "15–26",
+      "focus": [
+        "phon-1",
+        "phon-12",
+        "phon-16",
+        "phon-17",
+        "phon-20",
+        "phon-21",
+        "phon-24",
+        "phon-30",
+        "phon-33",
+        "phon-35",
+        "phon-39"
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "chapter": "P5",
+      "label": "Ch 5",
+      "scope": "109–139",
+      "focus": null
+    },
+    {
+      "date": "2027-01-12",
+      "chapter": "A2",
+      "label": "Ch 2 · 전반",
+      "scope": "35–45",
+      "focus": [
+        "phon-11",
+        "phon-21",
+        "phon-30",
+        "phon-31",
+        "phon-33"
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "chapter": "P8",
+      "label": "Ch 8",
+      "scope": "205–240",
+      "focus": null
+    },
+    {
+      "date": "2027-01-14",
+      "chapter": "A2",
+      "label": "Ch 2 · 후반",
+      "scope": "45–51",
+      "focus": [
+        "phon-3",
+        "phon-11",
+        "phon-21",
+        "phon-36",
+        "phon-37",
+        "phon-40",
+        "phon-41"
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "chapter": "P9",
+      "label": "Ch 9",
+      "scope": "242–278",
+      "focus": null
+    },
+    {
+      "date": "2027-01-19",
+      "chapter": "A3",
+      "label": "Ch 3 · 전반",
+      "scope": "60–76",
+      "focus": [
+        "phon-4",
+        "phon-7",
+        "phon-11",
+        "phon-12",
+        "phon-13",
+        "phon-16",
+        "phon-17",
+        "phon-19",
+        "phon-23",
+        "phon-30",
+        "phon-31",
+        "phon-32",
+        "phon-33",
+        "phon-38",
+        "phon-42"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "chapter": "P10",
+      "label": "Ch 10",
+      "scope": "279–305",
+      "focus": null
+    },
+    {
+      "date": "2027-01-21",
+      "chapter": "A3",
+      "label": "Ch 3 · 후반",
+      "scope": "76–81",
+      "focus": [
+        "phon-2",
+        "phon-12",
+        "phon-19",
+        "phon-21",
+        "phon-30",
+        "phon-31",
+        "phon-33"
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "chapter": "T2",
+      "label": "Ch 2",
+      "scope": "14–38",
+      "focus": null
+    },
+    {
+      "date": "2027-01-26",
+      "chapter": "A4",
+      "label": "Ch 4 · 전반",
+      "scope": "89–99",
+      "focus": [
+        "phon-1",
+        "phon-15",
+        "phon-20",
+        "phon-24"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "chapter": "T3",
+      "label": "Ch 3",
+      "scope": "39–65",
+      "focus": null
+    },
+    {
+      "date": "2027-01-28",
+      "chapter": "A4",
+      "label": "Ch 4 · 후반",
+      "scope": "99–110",
+      "focus": [
+        "phon-1",
+        "phon-20",
+        "phon-25",
+        "phon-26",
+        "phon-27"
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "chapter": "T4",
+      "label": "Ch 4",
+      "scope": "66–87",
+      "focus": null
+    },
+    {
+      "date": "2027-02-02",
+      "chapter": "A5",
+      "label": "Ch 5 · 전반",
+      "scope": "115–126",
+      "focus": [
+        "phon-2",
+        "phon-5",
+        "phon-6",
+        "phon-10",
+        "phon-12",
+        "phon-14",
+        "phon-19",
+        "phon-22",
+        "phon-27",
+        "phon-29",
+        "phon-30",
+        "phon-38",
+        "phon-43"
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "chapter": "T6",
+      "label": "Ch 6",
+      "scope": "108–129",
+      "focus": null
+    },
+    {
+      "date": "2027-02-04",
+      "chapter": "A5",
+      "label": "Ch 5 · 후반",
+      "scope": "126–138",
+      "focus": [
+        "phon-39"
+      ]
+    },
+    {
+      "date": "2027-02-08",
+      "chapter": "T7",
+      "label": "Ch 7",
+      "scope": "130–154",
+      "focus": null
+    },
+    {
+      "date": "2027-02-10",
+      "chapter": "T20",
+      "label": "Ch 20",
+      "scope": "488–511",
+      "focus": null
+    },
+    {
+      "date": "2027-02-15",
+      "chapter": "C2",
+      "label": "Phonetics",
+      "scope": "14–52",
+      "focus": null
+    },
+    {
+      "date": "2027-02-16",
+      "chapter": "C3",
+      "label": "Phonology",
+      "scope": "57–88",
+      "focus": null
+    },
+    {
+      "date": "2027-02-17",
+      "chapter": "C5",
+      "label": "Syntax 1",
+      "scope": "5.1–5.2 (추정)",
+      "focus": [
+        "syntax-1",
+        "syntax-2",
+        "syntax-7",
+        "syntax-10",
+        "syntax-11",
+        "syntax-12",
+        "syntax-13",
+        "syntax-17",
+        "syntax-20",
+        "syntax-22",
+        "syntax-24",
+        "syntax-26",
+        "syntax-27",
+        "syntax-30",
+        "syntax-31",
+        "syntax-32",
+        "syntax-33",
+        "syntax-34",
+        "syntax-35",
+        "syntax-37",
+        "syntax-38",
+        "syntax-39",
+        "syntax-40",
+        "syntax-42",
+        "syntax-43",
+        "syntax-46",
+        "syntax-47",
+        "syntax-48",
+        "syntax-51",
+        "syntax-52",
+        "syntax-53"
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "chapter": "C5",
+      "label": "Syntax 2",
+      "scope": "5.3–5.5 (추정)",
+      "focus": [
+        "syntax-4",
+        "syntax-6",
+        "syntax-9",
+        "syntax-14",
+        "syntax-15",
+        "syntax-18",
+        "syntax-19",
+        "syntax-20",
+        "syntax-21",
+        "syntax-23",
+        "syntax-25",
+        "syntax-26",
+        "syntax-28",
+        "syntax-29",
+        "syntax-32",
+        "syntax-38",
+        "syntax-39",
+        "syntax-41",
+        "syntax-44",
+        "syntax-49",
+        "syntax-50",
+        "syntax-53"
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "chapter": "C6",
+      "label": "Semantics 1",
+      "scope": "6.1–6.3 (추정)",
+      "focus": [
+        "sem-1",
+        "sem-3",
+        "sem-6",
+        "sem-10",
+        "sem-13",
+        "sem-15",
+        "sem-18",
+        "sem-19",
+        "sem-21",
+        "syntax-12"
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "chapter": "C6",
+      "label": "Semantics 2",
+      "scope": "6.4–6.5 (추정)",
+      "focus": [
+        "sem-2",
+        "sem-4",
+        "sem-5",
+        "sem-7",
+        "sem-8",
+        "sem-9",
+        "sem-11",
+        "sem-12",
+        "sem-14",
+        "sem-16",
+        "sem-17",
+        "sem-20",
+        "syntax-46"
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "chapter": "C4",
+      "label": "Morphology",
+      "scope": "100–128",
+      "focus": null
+    }
+  ],
+  "meetings": [
+    {
+      "date": "2027-01-08",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "A1",
+        "P2",
+        "P4"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "A2",
+        "P5",
+        "P8"
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "A3",
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "A4",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "A5",
+        "T4",
+        "T6"
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "label": "음성학 발표 준비",
+      "chapters": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "label": "음성학 발표 준비",
+      "chapters": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "label": "Zoom · 음성학 발표",
+      "chapters": [
+        "T7",
+        "T20",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "label": "Zoom 문제풀이",
+      "chapters": [
+        "C2",
+        "C3",
+        "C5"
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "label": "Morphology 발표 준비",
+      "chapters": [
+        "C4"
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "label": "Zoom · Morphology 발표",
+      "chapters": [
+        "C6",
+        "C4"
+      ]
+    }
+  ]
+}
