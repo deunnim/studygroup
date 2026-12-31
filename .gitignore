@@ -1,0 +1,5 @@
+data/pdfs/*.pdf
+study_progress.json
+__pycache__/
+.venv/
+.streamlit/secrets.toml
