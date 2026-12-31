@@ -5,7 +5,8 @@ from urllib.parse import quote_plus
 import fitz
 import streamlit as st
 from storage import Store, MEMBERS, now_seoul, stamp, submission_state, MAX_BYTES
-from weekly_sets import WEEKLY, question_ids, build_pdf
+from weekly_sets import WEEKLY, question_ids
+from weekly_download import load_weekly_pdf, filename as weekly_filename
 
 ROOT=Path(__file__).resolve().parent
 st.set_page_config(page_title="세 사람의 임용 스터디",page_icon="🌷",layout="wide",initial_sidebar_state="collapsed")
@@ -315,14 +316,23 @@ def meeting_view():
  w=WEEKLY[day];six=question_ids(day)
  box(f'<span class="tag">🎥 {day[5:]} 금요일</span><h3>Zoom 주간 기출 6문제</h3><p>{esc(w["scope"])}</p><p>{esc(w["note"])}</p>')
  if not allowed():st.info("멤버 로그인 후 기출 PDF를 열람할 수 있습니다.");return
- path=ROOT/"data/weekly_pdfs"/f"Zoom_{day}_6_questions.pdf"
  try:
-  problem_pdf=path.read_bytes() if path.is_file() else build_pdf(day,BY_ID,qsource)
-  st.download_button("📥 문제 6개 모음 PDF 다운로드",problem_pdf,file_name=f"Zoom_{day}_6_questions.pdf",mime="application/pdf",type="primary",use_container_width=True)
+  problem_pdf=load_weekly_pdf(day,BY_ID,qsource,ROOT)
+  st.download_button(
+   label="📥 이번 주 6문제 PDF 다운로드",
+   data=problem_pdf,
+   file_name=weekly_filename(day),
+   mime="application/pdf",
+   key=f"weekly_pdf_{day}",
+   on_click="ignore",
+   type="primary",
+   use_container_width=True,
+  )
+  st.caption(f"{day[5:]} 금요일 · 문제 6개 / 해설 제외 · PDF {len(problem_pdf)/1024:.0f} KB")
  except FileNotFoundError:
-  st.warning("기출 원본 PDF를 사이드바에서 업로드하면 문제 PDF를 만들 수 있어요.")
- except Exception:
-  st.error("문제 PDF를 생성하지 못했습니다.")
+  st.error("주간 PDF 자료 파일(weekly_assets.zip)이 배포 폴더에 없습니다. 수정본의 파일을 app.py와 같은 위치에 넣어 주세요.")
+ except Exception as e:
+  st.error(f"주간 PDF를 열지 못했습니다. 자료 파일을 확인해 주세요. ({type(e).__name__})")
  if st.button("▶ 첫 문제부터 풀기",key="firstweek",use_container_width=True):
   SS.last_list=six;SS.question=six[0];st.rerun()
  count=0
